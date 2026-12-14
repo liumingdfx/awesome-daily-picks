@@ -1,6 +1,6 @@
 # Awesome Daily Picks
 
-**中文** · 网站：https://liumingdfx.github.io/awesome-daily-picks/
+**中文** · 网站：https://wuhuarou.wwxx.uk/
 
 > 每日 GitHub 热门与新兴开源项目精选：AI Agent、模型推理、开发工具、基础设施、金融量化等各个方面，按类别整理，每小时更新。
 >
