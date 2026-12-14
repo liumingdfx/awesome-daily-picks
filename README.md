@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 114 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 120 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（24 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（25 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（16 个）
-- [AI 应用](#ai-应用)（12 个）
+- [AI 应用](#ai-应用)（13 个）
 - [开发工具与效率](#开发工具与效率)（17 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（14 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（16 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（12 个）
 - [金融、量化与数据](#金融量化与数据)（5 个）
-- [学习资源与精选清单](#学习资源与精选清单)（9 个）
-- [其他新兴实验](#其他新兴实验)（5 个）
+- [学习资源与精选清单](#学习资源与精选清单)（10 个）
+- [其他新兴实验](#其他新兴实验)（6 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -63,6 +63,8 @@
   开源个人 AI 助手与 Agent 框架，能规划任务、调用工具技能，带记忆自我进化。
 - **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ★ 39.1k · JavaScript
   本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，省 token。
+- **[openai/skills](https://github.com/openai/skills)** · ★ 29.7k · Python
+  OpenAI 官方的 Codex Skills 目录，收录可直接安装的技能包。
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ★ 24.4k · Python
   在聊天里干活的 AI Agent 平台，支持 Discord、Slack、Telegram、企业微信等机器人接入。
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** · ★ 23.5k · Python
@@ -126,6 +128,8 @@
 
 语音、视频、游戏、办公等直接面向使用场景的 AI 产品。
 
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · ★ 102.8k · TypeScript
+  HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，也能配合 Claude Code、Codex 剪辑和复刻视频。
 - **[bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** · ★ 64.6k · Python
   B 站开源的少样本语音克隆 TTS，1 分钟语音就能训练出不错的合成模型。
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** · ★ 24.1k · Python
@@ -195,6 +199,10 @@
 
 任务管理器、远程桌面、兼容层，以及可自己部署的 CRM、客服、邮件等应用。
 
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · ★ 157.5k · C
+  在电脑上显示并控制安卓设备，低延迟投屏与录屏的经典工具。
+- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** · ★ 42.5k · C++
+  跨平台 BitTorrent 下载客户端，无广告、功能完整。
 - **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · ★ 18.1k · Rust
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
@@ -277,6 +285,8 @@
   知名品牌设计系统的 DESIGN.md 合集，放进项目就能让编程 Agent 生成同风格 UI。
 - **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ★ 83.2k · Python
   从零学 AI 工程的系统教程：学、做、再分享。
+- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** · ★ 78.0k · Jupyter Notebook
+  OpenAI 官方 API 使用示例与指南合集。
 - **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** · ★ 12.7k · CSS
   AI 副业赚钱方法大集合，教你用 AI 做副业项目。
 - **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** · ★ 4,514 · Python
@@ -297,6 +307,8 @@
 
 还不好归类、但值得看一眼的新实验。
 
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** · ★ 12.3k · Rust
+  用 Rust 重写 Minecraft 26.3 的实验性项目。
 - **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** 📦 · ★ 9,210 · JavaScript
   追踪 GTA VI 在 PC 上运行进展的社区移植/模拟动态站（仓库已归档）。
 - **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** · ★ 7,512 · Assembly
