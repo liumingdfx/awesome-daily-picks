@@ -140,7 +140,7 @@
   面向 Unity/Unreal 的游戏开发 Agent 工具集，支持多种编程 Agent。
 - **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** · ★ 6,258 · Python
   在自己电脑或手机上跑无审查 AI：自动检测设备、选模型并装进 Ollama。
-- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** · ★ 3,093 · TypeScript
+- **[Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)** · ★ 3,178 · TypeScript
   WebGL2 的 Live2D 工作室，带面部追踪和 Agent 技能支持。
 - **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** · ★ 2,830 · JavaScript
   Agent 技能：做像素风游戏和动画。
