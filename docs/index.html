@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Daily Picks · 每日 GitHub 热门开源项目精选</title>
+<meta name="description" content="每日 GitHub 热门与新兴开源项目精选：AI Agent、模型推理、开发工具、基础设施、金融量化等各个方面，按类别整理，每小时更新。只收录星标 > 500 的项目，疑似刷星会标记说明。">
+<style>
+  :root{
+    --text:#1f2328; --muted:#656d76; --border:#e3e6ea; --bg:#ffffff;
+    --accent:#9a6700; --link:#0969da;
+    --cta-bg:#fff8e1; --cta-border:#ecd28a;
+    --warn-bg:#fff4e0; --warn-text:#8a5a00;
+    --chip-bg:#f3f4f6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  a{color:var(--link)}
+
+  /* hero */
+  .hero{padding:52px 0 6px}
+  .hero h1{font-size:42px;line-height:1.15;margin:0 0 14px;letter-spacing:-.5px}
+  .tagline-zh{font-size:17px;margin:0 0 6px;max-width:760px}
+  .tagline-en{font-size:14px;color:var(--muted);margin:0 0 16px;max-width:760px}
+  .stats{font-size:14px;color:var(--muted);margin:0}
+  .stats b{color:var(--text);font-weight:600}
+
+  /* 观金时 CTA */
+  .cta{
+    display:flex;gap:20px;align-items:center;
+    background:var(--cta-bg);border:1px solid var(--cta-border);
+    border-radius:14px;padding:18px 22px;margin:26px 0 6px;
+  }
+  .cta-text{flex:1}
+  .cta-title{font-size:17px;font-weight:700;margin:0 0 4px}
+  .cta-text p:last-child{margin:0;font-size:14.5px;color:#4a4230}
+  .cta-btn{
+    flex:none;background:#1f2328;color:#fff;text-decoration:none;
+    padding:11px 20px;border-radius:9px;font-size:15px;font-weight:600;white-space:nowrap;
+  }
+  .cta-btn:hover{background:#000}
+
+  /* controls */
+  .controls{
+    position:sticky;top:0;z-index:20;margin-top:26px;
+    background:rgba(255,255,255,.93);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);padding:14px 0 12px;
+  }
+  #search{
+    width:100%;padding:11px 15px;font-size:15px;color:var(--text);
+    border:1px solid var(--border);border-radius:11px;outline:none;background:#fff;
+    font-family:inherit;
+  }
+  #search:focus{border-color:#b6bec7;box-shadow:0 0 0 3px rgba(9,105,218,.12)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+  .chip{
+    border:1px solid var(--border);background:var(--chip-bg);color:var(--text);
+    padding:5px 13px;border-radius:999px;font-size:13.5px;cursor:pointer;font-family:inherit;
+  }
+  .chip span{color:var(--muted);font-size:12.5px;margin-left:2px}
+  .chip:hover{border-color:#c4ccd4}
+  .chip.active{background:#1f2328;border-color:#1f2328;color:#fff}
+  .chip.active span{color:#c9d1d9}
+
+  main{scroll-margin-top:130px;padding-bottom:8px}
+  .sec-title{font-size:22px;margin:38px 0 4px;display:flex;align-items:center;gap:9px}
+  .sec-title .dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .sec-title .count{font-size:13px;color:var(--muted);font-weight:400}
+  .cat-desc{color:var(--muted);font-size:14px;margin:0 0 16px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:14px}
+  .card{
+    border:1px solid var(--border);border-radius:13px;padding:16px 18px;
+    display:flex;flex-direction:column;gap:6px;background:#fff;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .card:hover{border-color:#c4ccd4;box-shadow:0 2px 10px rgba(31,35,40,.06)}
+  .card-head{font-size:16px}
+  .card-head .name{font-weight:650;color:var(--text);text-decoration:none;word-break:break-all}
+  .card-head .name:hover{color:var(--link);text-decoration:underline}
+  .meta{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--muted)}
+  .meta .star{color:var(--accent);font-weight:600}
+  .meta .lang{background:var(--chip-bg);border-radius:999px;padding:1px 9px;font-size:12.5px}
+  .desc{margin:0;font-size:14.5px;color:#333a42}
+  .warn{
+    margin:2px 0 0;background:var(--warn-bg);color:var(--warn-text);
+    border-radius:9px;padding:8px 11px;font-size:13px;line-height:1.55;
+  }
+  .empty{text-align:center;color:var(--muted);padding:48px 0;font-size:15px}
+
+  footer{border-top:1px solid var(--border);margin-top:52px;padding:26px 0 44px}
+  footer p{margin:0 0 6px;font-size:13.5px;color:var(--muted)}
+  footer a{text-decoration:none}
+  footer a:hover{text-decoration:underline}
+
+  @media (max-width:640px){
+    .hero{padding-top:36px}
+    .hero h1{font-size:31px}
+    .tagline-zh{font-size:15.5px}
+    .cta{flex-direction:column;align-items:stretch}
+    .cta-btn{text-align:center}
+    .sec-title{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Awesome Daily Picks</h1>
+    <p class="tagline-zh">每日 GitHub 热门与新兴开源项目精选：AI Agent、模型推理、开发工具、基础设施、金融量化等各个方面，按类别整理，每小时更新。</p>
+    <p class="tagline-en">A daily curated list of trending and emerging open-source projects on GitHub, organized by category and updated hourly.</p>
+    <p class="stats" id="stats">收录 <b>92</b> 个项目 · 每小时更新 · 星标数据整理于 2026-12-14</p>
+
+    <div class="cta">
+      <div class="cta-text">
+        <p class="cta-title">🥇 买金前，先看一眼</p>
+        <p>观金时是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。</p>
+      </div>
+      <a class="cta-btn" href="https://fcwhr.wwxx.uk" target="_blank" rel="noopener">打开观金时</a>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <input id="search" type="search" placeholder="搜索项目名称、介绍或语言…" autocomplete="off" aria-label="搜索项目">
+    <nav class="chips" id="chips" aria-label="类别筛选"></nav>
+  </div>
+</div>
+
+<main class="wrap" id="listTop">
+  <section id="featured"></section>
+  <div id="list"></div>
+  <p id="empty" class="empty" hidden>没有找到匹配的项目，换个关键词试试。</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://github.com/liumingdfx/awesome-daily-picks" target="_blank" rel="noopener">GitHub 仓库</a> · 只收录星标 &gt; 500 的项目，疑似刷星会标记说明 · 本清单以 CC0-1.0 发布</p>
+    <p id="srcNote">数据来自仓库 README，每小时更新。</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+/* 内置快照（2026-12-14）：fetch 仓库 README 失败时兜底 */
+const SNAPSHOT = {"generated": "2026-12-14", "categories": [{"name": "AI Agent 与智能体", "desc": "编程 Agent、个人助手、Agent 框架与技能包——让 AI 自己动手干活的项目。", "items": [{"name": "mattpocock/skills", "url": "https://github.com/mattpocock/skills", "stars": 346334, "lang": "Shell", "desc": "作者自用的 Agent 技能集（.agents 目录），给编程 Agent 用的实战技能包。", "warn": null, "archived": false, "starsLabel": "346.3k"}, {"name": "obra/superpowers", "url": "https://github.com/obra/superpowers", "stars": 337347, "lang": "Shell", "desc": "Agent 技能框架加一套软件开发方法论，给编程 Agent 用的工作流规范。", "warn": null, "archived": false, "starsLabel": "337.3k"}, {"name": "NousResearch/hermes-agent", "url": "https://github.com/NousResearch/hermes-agent", "stars": 271670, "lang": "Python", "desc": "Nous Research 的开源 Agent，主打能随使用不断成长、积累经验。", "warn": null, "archived": false, "starsLabel": "271.7k"}, {"name": "DietrichGebert/ponytail", "url": "https://github.com/DietrichGebert/ponytail", "stars": 211991, "lang": "JavaScript", "desc": "让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。", "warn": null, "archived": false, "starsLabel": "212.0k"}, {"name": "stablyai/orca", "url": "https://github.com/stablyai/orca", "stars": 179765, "lang": "TypeScript", "desc": "用自己的订阅（Claude Code、Codex 等）跑一支 Agent 舰队，支持桌面、手机和远程运行。", "warn": null, "archived": false, "starsLabel": "179.8k"}, {"name": "Panniantong/Agent-Reach", "url": "https://github.com/Panniantong/Agent-Reach", "stars": 120083, "lang": "Python", "desc": "给 Agent 一双看互联网的眼睛：一个 CLI 读搜 Twitter、Reddit、YouTube、B 站、小红书等平台。", "warn": null, "archived": false, "starsLabel": "120.1k"}, {"name": "pingdotgg/t3code", "url": "https://github.com/pingdotgg/t3code", "stars": 99342, "lang": "TypeScript", "desc": "在任意电脑或手机上控制 Claude Code、Codex 等编程 Agent。", "warn": null, "archived": false, "starsLabel": "99.3k"}, {"name": "ruvnet/ruflo", "url": "https://github.com/ruvnet/ruflo", "stars": 84266, "lang": "TypeScript", "desc": "Agent 运行框架，支持多 Agent 群体协作和自主工作流。", "warn": null, "archived": false, "starsLabel": "84.3k"}, {"name": "mvanhorn/last30days-skill", "url": "https://github.com/mvanhorn/last30days-skill", "stars": 84138, "lang": "Python", "desc": "Agent 技能：跨 Reddit、X、YouTube、HN 等十几个来源调研任意话题的近况。", "warn": null, "archived": false, "starsLabel": "84.1k"}, {"name": "Alishahryar1/free-claude-code", "url": "https://github.com/Alishahryar1/free-claude-code", "stars": 79502, "lang": "Python", "desc": "聚合免费额度，在终端、IDE 或手机上免费使用 Claude Code、Codex 等编程 Agent。", "warn": null, "archived": false, "starsLabel": "79.5k"}, {"name": "hindsightai/hindsight", "url": "https://github.com/hindsightai/hindsight", "stars": 72570, "lang": "Python", "desc": "给 Agent 用的记忆系统，能从过去的交互里学习。", "warn": null, "archived": false, "starsLabel": "72.6k"}, {"name": "ccch1mneyyy/dsh-Go", "url": "https://github.com/ccch1mneyyy/dsh-Go", "stars": 51885, "lang": "Dart", "desc": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。", "warn": "⚠️ 疑似刷星：创建约 1.5 个月即 5.2 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。", "archived": false, "starsLabel": "51.9k"}, {"name": "zhayujie/CowAgent", "url": "https://github.com/zhayujie/CowAgent", "stars": 48332, "lang": "Python", "desc": "开源个人 AI 助手与 Agent 框架，能规划任务、调用工具技能，带记忆自我进化。", "warn": null, "archived": false, "starsLabel": "48.3k"}, {"name": "mksglu/context-mode", "url": "https://github.com/mksglu/context-mode", "stars": 39087, "lang": "JavaScript", "desc": "本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，省 token。", "warn": null, "archived": false, "starsLabel": "39.1k"}, {"name": "langbot-app/LangBot", "url": "https://github.com/langbot-app/LangBot", "stars": 24419, "lang": "Python", "desc": "在聊天里干活的 AI Agent 平台，支持 Discord、Slack、Telegram、企业微信等机器人接入。", "warn": null, "archived": false, "starsLabel": "24.4k"}, {"name": "andrewyng/openworker", "url": "https://github.com/andrewyng/openworker", "stars": 23471, "lang": "Python", "desc": "桌面应用加 Agent 框架 SDK，用来做调研、写作、审代码等日常任务，可自选云端或本地模型。", "warn": null, "archived": false, "starsLabel": "23.5k"}, {"name": "google/artemis", "url": "https://github.com/google/artemis", "stars": 19031, "lang": "Python", "desc": "把自然语言指令变成可靠的 Android 自动化流程，Google 出品。", "warn": null, "archived": false, "starsLabel": "19.0k"}, {"name": "CopilotKit/OpenBot", "url": "https://github.com/CopilotKit/OpenBot", "stars": 15713, "lang": "TypeScript", "desc": "可自托管的开源 AI 机器人，替代闭源方案，可接任意 Agent、模型和工具。", "warn": null, "archived": false, "starsLabel": "15.7k"}, {"name": "RinDig/icm-architect", "url": "https://github.com/RinDig/icm-architect", "stars": 12007, "lang": "Python", "desc": "Agent 技能：把任意流程、想法或问题设计成文件夹式的工作区架构。", "warn": null, "archived": false, "starsLabel": "12.0k"}, {"name": "microsoft/FreeHand", "url": "https://github.com/microsoft/FreeHand", "stars": 11363, "lang": "Python", "desc": "微软的 Agent 框架实验：只保留一个 bash 工具和约 200 词的提示词。", "warn": null, "archived": false, "starsLabel": "11.4k"}, {"name": "MervinPraison/PraisonAI", "url": "https://github.com/MervinPraison/PraisonAI", "stars": 10291, "lang": "Python", "desc": "可完全离线运行的 Python Agent 框架，面向注重隐私的团队和个人电脑。", "warn": null, "archived": false, "starsLabel": "10.3k"}, {"name": "MiniMax-AI/minimax-code", "url": "https://github.com/MiniMax-AI/minimax-code", "stars": 3534, "lang": "TypeScript", "desc": "MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。", "warn": null, "archived": false, "starsLabel": "3,534"}, {"name": "AgenticOrgLab/ExecOrchestra", "url": "https://github.com/AgenticOrgLab/ExecOrchestra", "stars": 3207, "lang": "Python", "desc": "异构资源编排框架，把工具、模型、技能和 Agent 组合成可执行计划。", "warn": "⚠️ 疑似刷星：星标/复刻比约 160（正常热门项目多在 5–30），open issue 仅 2 个，星标数谨慎参考。", "archived": false, "starsLabel": "3,207"}]}, {"name": "AI 模型、推理与训练", "desc": "本地推理引擎、模型训练与微调工具，以及模型本身。", "items": [{"name": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "stars": 83856, "lang": "Python", "desc": "本地运行和训练大模型与扩散模型的 UI，支持 GGUF、MLX 等多种格式与模型。", "warn": null, "archived": false, "starsLabel": "83.9k"}, {"name": "Niko1221/Strata", "url": "https://github.com/Niko1221/Strata", "stars": 62609, "lang": "C++", "desc": "让大模型在普通消费级硬件上跑的推理引擎，一键安装，支持各家 CPU/GPU。", "warn": "⚠️ 疑似刷星：创建不到 3 个月即 6.2 万星，增长异常快；不过复刻比正常、issue 很多，星标数谨慎参考。", "archived": false, "starsLabel": "62.6k"}, {"name": "p-e-w/heretic", "url": "https://github.com/p-e-w/heretic", "stars": 47028, "lang": "Python", "desc": "免训练修改语言模型：去除审查、抑制废话和谄媚等（仓库已归档）。", "warn": null, "archived": true, "starsLabel": "47.0k"}, {"name": "AlexsJones/llmfit", "url": "https://github.com/AlexsJones/llmfit", "stars": 40203, "lang": "Rust", "desc": "一条命令查清你的硬件能跑哪些模型，覆盖数百个模型与服务商。", "warn": null, "archived": false, "starsLabel": "40.2k"}, {"name": "jundot/omlx", "url": "https://github.com/jundot/omlx", "stars": 25670, "lang": "Python", "desc": "Apple Silicon 上的 LLM 推理服务器，带连续批处理和 SSD 缓存，菜单栏管理。", "warn": null, "archived": false, "starsLabel": "25.7k"}, {"name": "magnitudedev/magnitude", "url": "https://github.com/magnitudedev/magnitude", "stars": 19029, "lang": "Rust", "desc": "把模型摊到 GPU、内存和 SSD 上运行的推理引擎，让日常电脑也能跑大模型。", "warn": null, "archived": false, "starsLabel": "19.0k"}, {"name": "cactus-compute/cactus", "url": "https://github.com/cactus-compute/cactus", "stars": 15442, "lang": "Python", "desc": "面向消费设备的端侧智能引擎，体积小，支持 Agent、语音和视觉。", "warn": null, "archived": false, "starsLabel": "15.4k"}, {"name": "FareedKhan-dev/kimi-k3-in-c", "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c", "stars": 13296, "lang": "C", "desc": "用纯 C99 在单颗 CPU、8.24GB 内存里跑 2.78 万亿参数的 Kimi K3 推理。", "warn": null, "archived": false, "starsLabel": "13.3k"}, {"name": "jesdga95/basalt", "url": "https://github.com/jesdga95/basalt", "stars": 6799, "lang": "C++", "desc": "为 NVIDIA Blackwell 优化的本地推理引擎。", "warn": null, "archived": false, "starsLabel": "6,799"}, {"name": "usemoss/moss", "url": "https://github.com/usemoss/moss", "stars": 5620, "lang": "Python", "desc": "低延迟 LLM 推理，内置检索，面向语音、Web 和长时运行的 Agent。", "warn": null, "archived": false, "starsLabel": "5,620"}, {"name": "Covex-Code/covex-neuron", "url": "https://github.com/Covex-Code/covex-neuron", "stars": 3471, "lang": "Python", "desc": "面向 AWS Trainium 的生产级 LLM 推理引擎，基于 vLLM。", "warn": null, "archived": false, "starsLabel": "3,471"}, {"name": "MiniMax-AI/MFlashKV", "url": "https://github.com/MiniMax-AI/MFlashKV", "stars": 3150, "lang": "C++", "desc": "让加速器内核直接读写 NVMe SSD 上的数据块，MiniMax 出品的存储直通方案。", "warn": null, "archived": false, "starsLabel": "3,150"}, {"name": "QwenLM/Qwen-SVG", "url": "https://github.com/QwenLM/Qwen-SVG", "stars": 3107, "lang": null, "desc": "通义千问的多模态模型，用共享代码表示生成视觉、语言和音频。", "warn": null, "archived": false, "starsLabel": "3,107"}]}, {"name": "AI 应用", "desc": "语音、视频、游戏、办公等直接面向使用场景的 AI 产品。", "items": [{"name": "bilibili/GPT-SoVITS", "url": "https://github.com/bilibili/GPT-SoVITS", "stars": 64588, "lang": "Python", "desc": "B 站开源的少样本语音克隆 TTS，1 分钟语音就能训练出不错的合成模型。", "warn": null, "archived": false, "starsLabel": "64.6k"}, {"name": "zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip", "stars": 24075, "lang": "Python", "desc": "开源 AI 视频剪辑桌面工具，把长视频自动剪成带字幕封面的短视频。", "warn": null, "archived": false, "starsLabel": "24.1k"}, {"name": "ethanplusai/sellbird", "url": "https://github.com/ethanplusai/sellbird", "stars": 11003, "lang": "Python", "desc": "开源客户开发平台，跑在自己的 Claude/ChatGPT 套餐上，找公司和决策人、验证邮箱。", "warn": null, "archived": false, "starsLabel": "11.0k"}, {"name": "PurpleDoubleD/locally-uncensored", "url": "https://github.com/PurpleDoubleD/locally-uncensored", "stars": 8596, "lang": "TypeScript", "desc": "桌面端一站式本地 AI 工作室：聊天、生图、生视频和编程 Agent，一个应用搞定。", "warn": null, "archived": false, "starsLabel": "8,596"}, {"name": "HKUDS/Game-Anything", "url": "https://github.com/HKUDS/Game-Anything", "stars": 7042, "lang": "JavaScript", "desc": "把想学的内容变成互动游戏的 AI 学习平台，港大团队出品。", "warn": null, "archived": false, "starsLabel": "7,042"}, {"name": "nexu-io/opengame", "url": "https://github.com/nexu-io/opengame", "stars": 6835, "lang": "TypeScript", "desc": "面向 Unity/Unreal 的游戏开发 Agent 工具集，支持多种编程 Agent。", "warn": null, "archived": false, "starsLabel": "6,835"}, {"name": "51bodila/all-uncensored-ai", "url": "https://github.com/51bodila/all-uncensored-ai", "stars": 6258, "lang": "Python", "desc": "在自己电脑或手机上跑无审查 AI：自动检测设备、选模型并装进 Ollama。", "warn": null, "archived": false, "starsLabel": "6,258"}, {"name": "Misakago/langcore-live2d-studio", "url": "https://github.com/Misakago/langcore-live2d-studio", "stars": 3093, "lang": "TypeScript", "desc": "WebGL2 的 Live2D 工作室，带面部追踪和 Agent 技能支持。", "warn": null, "archived": false, "starsLabel": "3,093"}, {"name": "xikhar/pixelcore", "url": "https://github.com/xikhar/pixelcore", "stars": 2830, "lang": "JavaScript", "desc": "Agent 技能：做像素风游戏和动画。", "warn": null, "archived": false, "starsLabel": "2,830"}]}, {"name": "开发工具与效率", "desc": "编辑器组件、CLI、图表与构建工具，帮开发者提效的东西。", "items": [{"name": "tt-a1i/archify", "url": "https://github.com/tt-a1i/archify", "stars": 109675, "lang": "JavaScript", "desc": "把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。", "warn": null, "archived": false, "starsLabel": "109.7k"}, {"name": "ChromeDevTools/chrome-devtools-mcp", "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "stars": 63573, "lang": "TypeScript", "desc": "Chrome DevTools 的 MCP 服务器，让编程 Agent 能调试浏览器。", "warn": null, "archived": false, "starsLabel": "63.6k"}, {"name": "jackwener/OpenCLI", "url": "https://github.com/jackwener/OpenCLI", "stars": 33336, "lang": "JavaScript", "desc": "把任意网站变成 CLI，并为 AI Agent 自动化已登录的 Chrome。", "warn": null, "archived": false, "starsLabel": "33.3k"}, {"name": "wrong-nebula/sculta", "url": "https://github.com/wrong-nebula/sculta", "stars": 23543, "lang": "Rust", "desc": "1.2MB 纯 Rust 的 3D 建模引擎，为 AI Agent 设计的无头 Blender 替代品。", "warn": "⚠️ 疑似刷星：创建 11 天即 2.3 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。", "archived": false, "starsLabel": "23.5k"}, {"name": "thesysdev/openui", "url": "https://github.com/thesysdev/openui", "stars": 23408, "lang": "TypeScript", "desc": "生成式 UI 的开放标准。", "warn": null, "archived": false, "starsLabel": "23.4k"}, {"name": "xtool-org/xtool", "url": "https://github.com/xtool-org/xtool", "stars": 18040, "lang": "Swift", "desc": "跨平台 Xcode 替代品，在 Linux/Windows/macOS 上构建部署 iOS 应用。", "warn": null, "archived": false, "starsLabel": "18.0k"}, {"name": "EL4CTEO/fast-anything", "url": "https://github.com/EL4CTEO/fast-anything", "stars": 7482, "lang": "Rust", "desc": "找出命令慢在哪 5%，在副本里尝试优化并用数据证明省了多少时间。", "warn": null, "archived": false, "starsLabel": "7,482"}, {"name": "dmtrKovalenko/fframes", "url": "https://github.com/dmtrKovalenko/fframes", "stars": 7037, "lang": "Rust", "desc": "程序化视频渲染框架，主打速度。", "warn": null, "archived": false, "starsLabel": "7,037"}, {"name": "zed-industries/gpui", "url": "https://github.com/zed-industries/gpui", "stars": 6412, "lang": "Rust", "desc": "Rust 的 GPU 加速 UI 框架，结合即时与保留两种模式，Zed 编辑器同源。", "warn": null, "archived": false, "starsLabel": "6,412"}, {"name": "google/anneal", "url": "https://github.com/google/anneal", "stars": 4550, "lang": "Lean", "desc": "用 Lean 4 对 Rust 程序做形式化验证，Google 出品。", "warn": null, "archived": false, "starsLabel": "4,550"}, {"name": "openai/mcpfs", "url": "https://github.com/openai/mcpfs", "stars": 3906, "lang": "Rust", "desc": "OpenAI 的 MCP 文件系统工具。", "warn": null, "archived": false, "starsLabel": "3,906"}, {"name": "hejingzhouai/geminidock", "url": "https://github.com/hejingzhouai/geminidock", "stars": 686, "lang": "Python", "desc": "把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。", "warn": null, "archived": false, "starsLabel": "686"}]}, {"name": "系统工具与自托管应用", "desc": "任务管理器、远程桌面、兼容层，以及可自己部署的 CRM、客服、邮件等应用。", "items": [{"name": "Ray-lea/Argus", "url": "https://github.com/Ray-lea/Argus", "stars": 18118, "lang": "Rust", "desc": "现代化的 Windows 任务管理器，Rust 加 GPUI 构建。", "warn": null, "archived": false, "starsLabel": "18.1k"}, {"name": "larpcity/larp", "url": "https://github.com/larpcity/larp", "stars": 16752, "lang": "HLSL", "desc": "兼容层：在 Windows 上原生运行 Xbox Series 游戏（需自备游戏文件）。", "warn": "⚠️ 疑似刷星：创建约一周即 1.6 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。", "archived": false, "starsLabel": "16.8k"}, {"name": "kunkundi/crossdesk", "url": "https://github.com/kunkundi/crossdesk", "stars": 13777, "lang": "C++", "desc": "轻量级跨平台远程桌面软件，支持 Web 客户端访问。", "warn": null, "archived": false, "starsLabel": "13.8k"}, {"name": "tiann/iDroid", "url": "https://github.com/tiann/iDroid", "stars": 11557, "lang": "C++", "desc": "主打「打开应用，你就在 iOS 里」的 iOS 应用运行方案。", "warn": "⚠️ 疑似刷星：创建不到一周即破万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。", "archived": false, "starsLabel": "11.6k"}, {"name": "nvdriver/nvdriver", "url": "https://github.com/nvdriver/nvdriver", "stars": 8600, "lang": "Rust", "desc": "干净室重写的开源 Rust Linux 内核驱动，替代 NVIDIA 闭源驱动。", "warn": null, "archived": false, "starsLabel": "8,600"}, {"name": "skuza-oss/vodka", "url": "https://github.com/skuza-oss/vodka", "stars": 8200, "lang": "HLSL", "desc": "高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器。", "warn": null, "archived": false, "starsLabel": "8,200"}, {"name": "mxhm11cr/WSM", "url": "https://github.com/mxhm11cr/WSM", "stars": 7320, "lang": "C++", "desc": "在 Windows 上以独立窗口运行 macOS 应用，带 Xcode 与 iOS 模拟器支持。", "warn": null, "archived": false, "starsLabel": "7,320"}, {"name": "ArnasDon/wacrm", "url": "https://github.com/ArnasDon/wacrm", "stars": 4711, "lang": "TypeScript", "desc": "可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道和群发。", "warn": null, "archived": false, "starsLabel": "4,711"}, {"name": "flectar/mail", "url": "https://github.com/flectar/mail", "stars": 4342, "lang": "Rust", "desc": "从零打造的原生邮件客户端，主打速度和低内存占用。", "warn": null, "archived": false, "starsLabel": "4,342"}, {"name": "abhinavxd/libredesk", "url": "https://github.com/abhinavxd/libredesk", "stars": 4212, "lang": "Go", "desc": "开源自托管客服工单系统，单文件部署，Intercom/Zendesk 的轻量替代。", "warn": null, "archived": false, "starsLabel": "4,212"}, {"name": "anshpay/simbox", "url": "https://github.com/anshpay/simbox", "stars": 3132, "lang": "Python", "desc": "在 Linux 上近原生速度运行苹果生态模拟器（iOS/iPadOS/watchOS/tvOS），无需 Mac。", "warn": null, "archived": false, "starsLabel": "3,132"}, {"name": "QwinkleTee/fastsh", "url": "https://github.com/QwinkleTee/fastsh", "stars": 2128, "lang": "Rust", "desc": "快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。", "warn": null, "archived": false, "starsLabel": "2,128"}]}, {"name": "基础设施、安全与运维", "desc": "逆向、安全审计、渗透测试、密钥管理与模型路由等底层设施。", "items": [{"name": "morluto/rea", "url": "https://github.com/morluto/rea", "stars": 498443, "lang": "TypeScript", "desc": "逆向工程工具：从应用行为一路逆到原生二进制。", "warn": null, "archived": false, "starsLabel": "498.4k"}, {"name": "cloudflare/security-audit-skill", "url": "https://github.com/cloudflare/security-audit-skill", "stars": 87046, "lang": "JavaScript", "desc": "Cloudflare 的编程 Agent 安全审计技能，多阶段审计并输出可机读的已验证发现。", "warn": null, "archived": false, "starsLabel": "87.0k"}, {"name": "KeygraphHQ/shannon", "url": "https://github.com/KeygraphHQ/shannon", "stars": 53416, "lang": "TypeScript", "desc": "面向 Web 应用和 API 的 AI 渗透测试工具，会实际执行利用来证明漏洞。", "warn": null, "archived": false, "starsLabel": "53.4k"}, {"name": "BaaRai/ARTEX", "url": "https://github.com/BaaRai/ARTEX", "stars": 40361, "lang": "Go", "desc": "AI 自主渗透测试系统，可自托管、不绑模型，发现带证据。", "warn": null, "archived": false, "starsLabel": "40.4k"}, {"name": "elementalsouls/Claude-BugHunter", "url": "https://github.com/elementalsouls/Claude-BugHunter", "stars": 38148, "lang": "Python", "desc": "Claude Code 漏洞挖掘与红队技能包，含 85 个技能和大量已披露报告模式。", "warn": null, "archived": false, "starsLabel": "38.1k"}, {"name": "Infisical/infisical", "url": "https://github.com/Infisical/infisical", "stars": 34018, "lang": "TypeScript", "desc": "开源的密钥、证书与访问管理平台。", "warn": null, "archived": false, "starsLabel": "34.0k"}, {"name": "BitterSecurity/Decepticon", "url": "https://github.com/BitterSecurity/Decepticon", "stars": 11924, "lang": "Python", "desc": "面向红队的自主攻击 Agent。", "warn": null, "archived": false, "starsLabel": "11.9k"}, {"name": "weave-os/router", "url": "https://github.com/weave-os/router", "stars": 6449, "lang": "Go", "desc": "面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。", "warn": null, "archived": false, "starsLabel": "6,449"}, {"name": "sai2fast/zword", "url": "https://github.com/sai2fast/zword", "stars": 2807, "lang": "Rust", "desc": "为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。", "warn": null, "archived": false, "starsLabel": "2,807"}]}, {"name": "金融、量化与数据", "desc": "行情情报、量化选股与交易数学。", "items": [{"name": "koala73/worldmonitor", "url": "https://github.com/koala73/worldmonitor", "stars": 94177, "lang": "TypeScript", "desc": "开源实时全球情报仪表盘，覆盖地缘、冲突、航运咽喉、市场与国家风险，带 API 和 MCP 服务器。", "warn": null, "archived": false, "starsLabel": "94.2k"}, {"name": "virattt/ai-hedge-fund", "url": "https://github.com/virattt/ai-hedge-fund", "stars": 65105, "lang": "Python", "desc": "AI 对冲基金团队：多个 Agent 分工做投资分析。", "warn": null, "archived": false, "starsLabel": "65.1k"}, {"name": "shiyu-coder/Kronos", "url": "https://github.com/shiyu-coder/Kronos", "stars": 49072, "lang": "Python", "desc": "金融市场语言的基础模型，用行情序列做预测。", "warn": null, "archived": false, "starsLabel": "49.1k"}, {"name": "sngyai/Sequoia-X", "url": "https://github.com/sngyai/Sequoia-X", "stars": 9276, "lang": "Python", "desc": "A 股自动选股系统，多种技术形态扫描，收盘后运行并推送飞书。", "warn": null, "archived": false, "starsLabel": "9,276"}, {"name": "51bodila/quant-trading-math", "url": "https://github.com/51bodila/quant-trading-math", "stars": 3780, "lang": "Python", "desc": "量化交易背后的数学：10 个层级、50 个公式、148 个带测试的 Python 函数。", "warn": null, "archived": false, "starsLabel": "3,780"}]}, {"name": "学习资源与精选清单", "desc": "教程、方法论与 awesome 精选合集。", "items": [{"name": "VoltAgent/awesome-design-md", "url": "https://github.com/VoltAgent/awesome-design-md", "stars": 140153, "lang": null, "desc": "知名品牌设计系统的 DESIGN.md 合集，放进项目就能让编程 Agent 生成同风格 UI。", "warn": null, "archived": false, "starsLabel": "140.2k"}, {"name": "rohitg00/ai-engineering-from-scratch", "url": "https://github.com/rohitg00/ai-engineering-from-scratch", "stars": 83182, "lang": "Python", "desc": "从零学 AI 工程的系统教程：学、做、再分享。", "warn": null, "archived": false, "starsLabel": "83.2k"}, {"name": "XiaomingX/ai-money-maker-handbook", "url": "https://github.com/XiaomingX/ai-money-maker-handbook", "stars": 12714, "lang": "CSS", "desc": "AI 副业赚钱方法大集合，教你用 AI 做副业项目。", "warn": null, "archived": false, "starsLabel": "12.7k"}, {"name": "RitOnchain/awesome-claude-trading", "url": "https://github.com/RitOnchain/awesome-claude-trading", "stars": 4514, "lang": "Python", "desc": "Claude 交易相关资源的精选清单。", "warn": null, "archived": false, "starsLabel": "4,514"}, {"name": "RitOnchain/awesome-free-ai-apis", "url": "https://github.com/RitOnchain/awesome-free-ai-apis", "stars": 2729, "lang": "Python", "desc": "免费 AI API 精选：89 个已验证服务商、458 个免费模型。", "warn": null, "archived": false, "starsLabel": "2,729"}, {"name": "anthropics/formal-math", "url": "https://github.com/anthropics/formal-math", "stars": 2477, "lang": "Lean", "desc": "Anthropic 发布的 Lean 4 机器验证数学形式化证明集。", "warn": null, "archived": false, "starsLabel": "2,477"}]}, {"name": "其他新兴实验", "desc": "还不好归类、但值得看一眼的新实验。", "items": [{"name": "4lwayz/portwatch-vi", "url": "https://github.com/4lwayz/portwatch-vi", "stars": 9210, "lang": "JavaScript", "desc": "追踪 GTA VI 在 PC 上运行进展的社区移植/模拟动态站（仓库已归档）。", "warn": null, "archived": true, "starsLabel": "9,210"}, {"name": "alesha-pro/llm.asm", "url": "https://github.com/alesha-pro/llm.asm", "stars": 7512, "lang": "Assembly", "desc": "裸机 UEFI Ring-0 的 AI 操作系统，纯汇编写成，在单张 RTX 3090 上跑大模型。", "warn": null, "archived": false, "starsLabel": "7,512"}, {"name": "erkamyaman/sleepytoken", "url": "https://github.com/erkamyaman/sleepytoken", "stars": 1219, "lang": "Rust", "desc": "趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。", "warn": null, "archived": false, "starsLabel": "1,219"}]}]};
+
+const CAT_DESC = {
+  "AI Agent 与智能体": "编程 Agent、个人助手、Agent 框架与技能包——让 AI 自己动手干活的项目。",
+  "AI 模型、推理与训练": "本地推理引擎、模型训练与微调工具，以及模型本身。",
+  "AI 应用": "语音、视频、游戏、办公等直接面向使用场景的 AI 产品。",
+  "开发工具与效率": "编辑器组件、CLI、图表与构建工具，帮开发者提效的东西。",
+  "系统工具与自托管应用": "任务管理器、远程桌面、兼容层，以及可自己部署的 CRM、客服、邮件等应用。",
+  "基础设施、安全与运维": "逆向、安全审计、渗透测试、密钥管理与模型路由等底层设施。",
+  "金融、量化与数据": "行情情报、量化选股与交易数学。",
+  "学习资源与精选清单": "教程、方法论与 awesome 精选合集。",
+  "其他新兴实验": "还不好归类、但值得看一眼的新实验。"
+};
+const CAT_COLORS = ["#7c5cd6","#2f7fd0","#d06a2f","#2e9e6b","#8a8f98","#c0453e","#b8860b","#4a7c59","#6b7c8d"];
+
+let DATA = SNAPSHOT;
+let activeCat = null;
+let query = "";
+
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function totalCount(){
+  return DATA.categories.reduce(function(a,c){ return a + c.items.length; }, 0);
+}
+
+function renderStats(){
+  document.getElementById("stats").innerHTML =
+    "收录 <b>" + totalCount() + "</b> 个项目 · 每小时更新 · 星标数据整理于 " + esc(DATA.generated || "2026-12-14");
+}
+
+function renderChips(){
+  const nav = document.getElementById("chips");
+  let html = '<button class="chip' + (activeCat === null ? " active" : "") + '" data-cat="">全部 <span>' + totalCount() + "</span></button>";
+  DATA.categories.forEach(function(c){
+    html += '<button class="chip' + (activeCat === c.name ? " active" : "") + '" data-cat="' + esc(c.name) + '">' +
+            esc(c.name) + " <span>" + c.items.length + "</span></button>";
+  });
+  nav.innerHTML = html;
+  nav.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click", function(){
+      activeCat = b.dataset.cat || null;
+      renderChips();
+      renderList();
+      document.getElementById("listTop").scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  });
+}
+
+function cardHTML(i){
+  return '<article class="card">' +
+    '<div class="card-head"><a class="name" href="' + esc(i.url) + '" target="_blank" rel="noopener">' + esc(i.name) + "</a>" +
+      (i.archived ? ' <span title="仓库已归档">📦</span>' : "") + "</div>" +
+    '<div class="meta"><span class="star">★ ' + esc(i.starsLabel) + "</span>" +
+      (i.lang ? '<span class="lang">' + esc(i.lang) + "</span>" : "") + "</div>" +
+    '<p class="desc">' + esc(i.desc) + "</p>" +
+    (i.warn ? '<p class="warn">' + esc(i.warn) + "</p>" : "") +
+  "</article>";
+}
+
+function matches(i){
+  if (!query) return true;
+  const q = query.toLowerCase();
+  return i.name.toLowerCase().includes(q) ||
+         (i.desc || "").toLowerCase().includes(q) ||
+         (i.lang || "").toLowerCase().includes(q);
+}
+
+function renderList(){
+  const filtering = activeCat !== null || query !== "";
+  const feat = document.getElementById("featured");
+  if (filtering) {
+    feat.innerHTML = "";
+  } else {
+    const top = DATA.categories.flatMap(function(c){ return c.items; })
+      .slice().sort(function(a,b){ return b.stars - a.stars; }).slice(0, 6);
+    feat.innerHTML =
+      '<h2 class="sec-title">🌟 精选 <span class="count">星标最高的 6 个项目</span></h2>' +
+      '<div class="grid">' + top.map(cardHTML).join("") + "</div>";
+  }
+
+  let html = "", shown = 0;
+  DATA.categories.forEach(function(c, idx){
+    if (activeCat && c.name !== activeCat) return;
+    const items = c.items.filter(matches);
+    if (!items.length) return;
+    shown += items.length;
+    const desc = c.desc || CAT_DESC[c.name] || "";
+    html += '<section class="cat">' +
+      '<h2 class="sec-title"><span class="dot" style="background:' + CAT_COLORS[idx % CAT_COLORS.length] + '"></span>' +
+        esc(c.name) + ' <span class="count">' + c.items.length + " 个</span></h2>" +
+      (desc ? '<p class="cat-desc">' + esc(desc) + "</p>" : "") +
+      '<div class="grid">' + items.map(cardHTML).join("") + "</div>" +
+    "</section>";
+  });
+  document.getElementById("list").innerHTML = html;
+  document.getElementById("empty").hidden = shown > 0;
+}
+
+function renderAll(){ renderStats(); renderChips(); renderList(); }
+
+/* ---- 解析仓库 README（v2 多行条目格式），容错：解析不了的条目跳过 ---- */
+function parseStars(label){
+  label = label.trim();
+  if (label.endsWith("k")) return Math.round(parseFloat(label) * 1000);
+  return parseInt(label.replace(/,/g, ""), 10) || 0;
+}
+function parseReadme(md){
+  const skip = new Set(["目录","参与贡献","许可","更新说明","常见问题"]);
+  const entryRe = /^- \*\*\[(.+?)\]\((https?:\/\/[^)]+)\)\*\*( 📦)? · ★ ([\d.,]+k?)(?: · (.+?))?\s*$/;
+  const cats = [];
+  let cur = null, item = null;
+  const dateMatch = md.match(/星标数据整理于 (\d{4}-\d{2}-\d{2})/);
+  for (const raw of md.split(/\r?\n/)) {
+    const line = raw.replace(/\s+$/, "");
+    if (line.startsWith("## ")) {
+      const name = line.slice(3).trim();
+      cur = skip.has(name) ? null : {name: name, desc: "", items: []};
+      if (cur) cats.push(cur);
+      item = null;
+      continue;
+    }
+    if (!cur) continue;
+    const m = line.match(entryRe);
+    if (m) {
+      item = {
+        name: m[1], url: m[2], archived: !!m[3],
+        starsLabel: m[4], stars: parseStars(m[4]),
+        lang: m[5] ? m[5].trim() : null,
+        desc: "", warn: null
+      };
+      cur.items.push(item);
+      continue;
+    }
+    if (item && /^ {2}\S/.test(line)) {
+      const t = line.trim();
+      if (t.startsWith("⚠️")) item.warn = t;
+      else item.desc = item.desc ? item.desc + t : t;
+      continue;
+    }
+    if (!item && line.trim() && !cur.desc && !line.startsWith("#")) {
+      cur.desc = line.trim();
+    }
+  }
+  const valid = cats.filter(function(c){ return c.items.length; });
+  const total = valid.reduce(function(a,c){ return a + c.items.length; }, 0);
+  if (total < 10) return null;
+  return {generated: dateMatch ? dateMatch[1] : "2026-12-14", categories: valid};
+}
+
+async function loadRemote(){
+  const note = document.getElementById("srcNote");
+  try {
+    const r = await fetch(
+      "https://raw.githubusercontent.com/liumingdfx/awesome-daily-picks/main/README.md?t=" + Date.now(),
+      {cache: "no-store"}
+    );
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const parsed = parseReadme(await r.text());
+    if (parsed) {
+      DATA = parsed;
+      note.textContent = "数据实时来自仓库 README，每小时更新。";
+      renderAll();
+    } else {
+      note.textContent = "数据来自内置快照（2026-12-14），仓库 README 更新后将自动同步。";
+    }
+  } catch (e) {
+    note.textContent = "数据来自内置快照（2026-12-14）。";
+  }
+}
+
+let searchTimer = null;
+document.getElementById("search").addEventListener("input", function(e){
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(function(){
+    query = e.target.value.trim();
+    renderList();
+  }, 120);
+});
+
+renderAll();
+loadRemote();
+</script>
+</body>
+</html>
