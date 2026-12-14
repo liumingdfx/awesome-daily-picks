@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 122 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 124 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -22,11 +22,11 @@
 - [AI Agent 与智能体](#ai-agent-与智能体)（26 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（16 个）
 - [AI 应用](#ai-应用)（13 个）
-- [开发工具与效率](#开发工具与效率)（17 个）
+- [开发工具与效率](#开发工具与效率)（18 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（16 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（12 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
-- [学习资源与精选清单](#学习资源与精选清单)（10 个）
+- [学习资源与精选清单](#学习资源与精选清单)（11 个）
 - [其他新兴实验](#其他新兴实验)（6 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
@@ -194,6 +194,8 @@
 - **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · ★ 686 · Python
   把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。
 
+- **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
+  把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
   面向 Agent 的无头 Blender：常驻守护进程加 CLI 与 MCP，用 JavaScript 调用 bpy API，无需 Python。
 
@@ -302,6 +304,8 @@
   Anthropic 发布的 Lean 4 机器验证数学形式化证明集。
 - **[51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)** · ★ 995 · Python
   量化交易双路径合集：从零学量化，或用 AI 交易 Agent 团队直接上手。
+- **[lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings)** · ★ 520 · HTML
+  AI API 网关与中转服务商排名对比清单，覆盖 OpenAI、Claude、Codex、GPT 等接口的第三方代理。
 - **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** · ★ 510 · Python
   GPT 代码生成视频技能包：整合 662 个开源 AI 纯代码视频技能与 10 大分类手册，支持反推视频提示词与逆向拆解，适用于 GPT、Claude、Gemini 等模型。
 - **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)** · ★ 501 · Python
