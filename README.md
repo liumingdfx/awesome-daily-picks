@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 92 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 110 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（23 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（13 个）
-- [AI 应用](#ai-应用)（9 个）
-- [开发工具与效率](#开发工具与效率)（12 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（12 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（9 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（24 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（16 个）
+- [AI 应用](#ai-应用)（12 个）
+- [开发工具与效率](#开发工具与效率)（16 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（14 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（11 个）
 - [金融、量化与数据](#金融量化与数据)（5 个）
-- [学习资源与精选清单](#学习资源与精选清单)（6 个）
-- [其他新兴实验](#其他新兴实验)（3 个）
+- [学习资源与精选清单](#学习资源与精选清单)（7 个）
+- [其他新兴实验](#其他新兴实验)（5 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -82,6 +82,8 @@
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
   异构资源编排框架，把工具、模型、技能和 Agent 组合成可执行计划。
   ⚠️ 疑似刷星：星标/复刻比约 160（正常热门项目多在 5–30），open issue 仅 2 个，星标数谨慎参考。
+- **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
+  给 Claude Code、Codex 和 Cursor 用的图标技能：匹配现有图标风格，或从零绘制成套图标。
 
 ## AI 模型、推理与训练
 
@@ -113,6 +115,12 @@
   让加速器内核直接读写 NVMe SSD 上的数据块，MiniMax 出品的存储直通方案。
 - **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** · ★ 3,107
   通义千问的多模态模型，用共享代码表示生成视觉、语言和音频。
+- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** · ★ 2,010 · Python
+  在自己电脑上用文字生成整首歌的音乐模型，流式生成速度比播放还快。
+- **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** · ★ 1,554 · Jupyter Notebook
+  通用大脑基础模型，一个模型处理 EEG、MEG、iEEG、fMRI 和 fNIRS 等脑信号。
+- **[weightspacelabs/theta](https://github.com/weightspacelabs/theta)** · ★ 741 · Python
+  面向神经网络本身的基础模型。
 
 ## AI 应用
 
@@ -136,6 +144,12 @@
   WebGL2 的 Live2D 工作室，带面部追踪和 Agent 技能支持。
 - **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** · ★ 2,830 · JavaScript
   Agent 技能：做像素风游戏和动画。
+- **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** · ★ 1,090 · Python
+  把一张平面图拆层做成 60fps 的 2.5D 视差短片，带真实景深和自动补全遮挡。
+- **[bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api)** · ★ 804 · Python
+  Nano Banana 3 的 Python、Node.js 与 cURL 客户端，支持透明 PNG、图层、SVG 和 8K。
+- **[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)** · ★ 697 · Python
+  估算论文在 ICLR、NeurIPS、ICML 等顶级 AI 会议的录用概率并给出定位建议。
 
 ## 开发工具与效率
 
@@ -163,6 +177,14 @@
   用 Lean 4 对 Rust 程序做形式化验证，Google 出品。
 - **[openai/mcpfs](https://github.com/openai/mcpfs)** · ★ 3,906 · Rust
   OpenAI 的 MCP 文件系统工具。
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** · ★ 1,745 · TypeScript
+  确定性仿真与基于模型的测试工具，用来验证代码行为。
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** · ★ 1,560
+  安全的系统编程语言：零 unsafe、带类型效应与值语义，自带自举编译器。
+- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** · ★ 1,302 · C++
+  630 种动画风格与 15 部长片的 C++ 示例集，可挑风格、拆镜头再改成自己的场景。
+- **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** · ★ 1,247
+  构建软件工厂的开放声明式规范。
 - **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · ★ 686 · Python
   把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。
 
@@ -194,6 +216,10 @@
   在 Linux 上近原生速度运行苹果生态模拟器（iOS/iPadOS/watchOS/tvOS），无需 Mac。
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** · ★ 2,128 · Rust
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
+- **[ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)** · ★ 811 · Kotlin
+  Android 的 LSPosed 模块，守护设备区域与环境设置。
+- **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
+  iOS 钱包卡面、状态栏与系统界面定制工具。
 
 ## 基础设施、安全与运维
 
@@ -213,10 +239,14 @@
   开源的密钥、证书与访问管理平台。
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.9k · Python
   面向红队的自主攻击 Agent。
+- **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
+  OSINT 工具，按用户名和邮箱在社交网络上搜索账号。
 - **[weave-os/router](https://github.com/weave-os/router)** · ★ 6,449 · Go
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
   为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。
+- **[erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)** · ★ 794 · Python
+  把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新、IP 排位、自动换班。
 
 ## 金融、量化与数据
 
@@ -249,6 +279,8 @@
   免费 AI API 精选：89 个已验证服务商、458 个免费模型。
 - **[anthropics/formal-math](https://github.com/anthropics/formal-math)** · ★ 2,477 · Lean
   Anthropic 发布的 Lean 4 机器验证数学形式化证明集。
+- **[51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)** · ★ 995 · Python
+  量化交易双路径合集：从零学量化，或用 AI 交易 Agent 团队直接上手。
 
 ## 其他新兴实验
 
@@ -260,6 +292,11 @@
   裸机 UEFI Ring-0 的 AI 操作系统，纯汇编写成，在单张 RTX 3090 上跑大模型。
 - **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · ★ 1,219 · Rust
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
+- **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
+  Windows 上的免费 Fortnite 伴侣应用：今日商店、宝箱与 NPC 地图等数据直接读自游戏文件。
+  ⚠️ 疑似刷星：星标/复刻比约 161（正常热门项目多在 5–30），open issue 为 0，星标数谨慎参考。
+- **[lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)** · ★ 530 · JavaScript
+  WebGL 2 体积云实验：种子化云形、动画气流与实时光照管线。
 
 ## 参与贡献
 
