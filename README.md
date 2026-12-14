@@ -15,7 +15,7 @@
 **图例**：★ 星标数 · ⚠️ 疑似刷星（信号见条目备注）· 📦 已归档
 
 > [!NOTE]
-> **关于星标真实性**：本清单会对星标异常的项目做标记，判断依据包括星标/复刻比（正常热门代码项目多在 5–30）、增长速度与仓库年龄是否匹配（如创建 1 个月内破万星、3 个月内破 5 万星）、社区活跃痕迹（如 open issue 数）。疑似项目的条目带 ⚠️ 并写明信号。标记代表疑似、非定论，读者自行判断。早期推荐过的 wrong-nebula/forma、gamingwithhomie/larp 两个仓库已下线（查不到），未收录。
+> **关于星标真实性**：本清单会对星标异常的项目做标记，判断以星标/复刻比和社区痕迹为主：复刻比异常高（正常热门代码项目多在 5–30）或星标巨大但 open issue 极少的，标记为疑似并写明信号；只是增长快、但复刻比与 issue 数正常的，不标记。标记代表疑似、非定论，读者自行判断。早期推荐过的 wrong-nebula/forma、gamingwithhomie/larp 两个仓库已下线（查不到），未收录。
 
 ## 目录
 
@@ -59,7 +59,6 @@
   给 Agent 用的记忆系统，能从过去的交互里学习。
 - **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** · ★ 51.9k · Dart
   把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-  ⚠️ 疑似刷星：创建约 1.5 个月即 5.2 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。
 - **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** · ★ 48.3k · Python
   开源个人 AI 助手与 Agent 框架，能规划任务、调用工具技能，带记忆自我进化。
 - **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ★ 39.1k · JavaScript
@@ -92,7 +91,6 @@
   本地运行和训练大模型与扩散模型的 UI，支持 GGUF、MLX 等多种格式与模型。
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)** · ★ 62.6k · C++
   让大模型在普通消费级硬件上跑的推理引擎，一键安装，支持各家 CPU/GPU。
-  ⚠️ 疑似刷星：创建不到 3 个月即 6.2 万星，增长异常快；不过复刻比正常、issue 很多，星标数谨慎参考。
 - **[p-e-w/heretic](https://github.com/p-e-w/heretic)** 📦 · ★ 47.0k · Python
   免训练修改语言模型：去除审查、抑制废话和谄媚等（仓库已归档）。
 - **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · ★ 40.2k · Rust
@@ -151,7 +149,6 @@
   把任意网站变成 CLI，并为 AI Agent 自动化已登录的 Chrome。
 - **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ★ 23.5k · Rust
   1.2MB 纯 Rust 的 3D 建模引擎，为 AI Agent 设计的无头 Blender 替代品。
-  ⚠️ 疑似刷星：创建 11 天即 2.3 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。
 - **[thesysdev/openui](https://github.com/thesysdev/openui)** · ★ 23.4k · TypeScript
   生成式 UI 的开放标准。
 - **[xtool-org/xtool](https://github.com/xtool-org/xtool)** · ★ 18.0k · Swift
@@ -177,12 +174,10 @@
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
   兼容层：在 Windows 上原生运行 Xbox Series 游戏（需自备游戏文件）。
-  ⚠️ 疑似刷星：创建约一周即 1.6 万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** · ★ 13.8k · C++
   轻量级跨平台远程桌面软件，支持 Web 客户端访问。
 - **[tiann/iDroid](https://github.com/tiann/iDroid)** · ★ 11.6k · C++
   主打「打开应用，你就在 iOS 里」的 iOS 应用运行方案。
-  ⚠️ 疑似刷星：创建不到一周即破万星，增长异常快；不过复刻比与 issue 数正常，星标数谨慎参考。
 - **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** · ★ 8,600 · Rust
   干净室重写的开源 Rust Linux 内核驱动，替代 NVIDIA 闭源驱动。
 - **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** · ★ 8,200 · HLSL
