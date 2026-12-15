@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 131 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 132 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（26 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（27 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
 - [AI 应用](#ai-应用)（13 个）
 - [开发工具与效率](#开发工具与效率)（19 个）
@@ -86,6 +86,8 @@
   ⚠️ 疑似刷星：星标/复刻比约 160（正常热门项目多在 5–30），open issue 仅 2 个，星标数谨慎参考。
 - **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
   给 Claude Code、Codex 和 Cursor 用的图标技能：匹配现有图标风格，或从零绘制成套图标。
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ★ 537 · Python
+  macOS 语音加屏幕 Agent：开口说话它就动手点击，可搭配任意模型使用。
 - **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** · ★ 532 · Python
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
 
