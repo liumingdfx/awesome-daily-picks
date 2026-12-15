@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 132 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 134 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,10 +19,10 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（27 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（28 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
 - [AI 应用](#ai-应用)（13 个）
-- [开发工具与效率](#开发工具与效率)（19 个）
+- [开发工具与效率](#开发工具与效率)（20 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（20 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（12 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
@@ -90,6 +90,8 @@
   macOS 语音加屏幕 Agent：开口说话它就动手点击，可搭配任意模型使用。
 - **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** · ★ 532 · Python
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
+- **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
+  面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 
 ## AI 模型、推理与训练
 
@@ -206,6 +208,8 @@
   把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
   面向 Agent 的无头 Blender：常驻守护进程加 CLI 与 MCP，用 JavaScript 调用 bpy API，无需 Python。
+- **[Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor)** · ★ 503 · Python
+  Google Antigravity（AGY）一键部署套件：精简防截断规约、三阶段巩固 Hook、自动更新冻结与一键无损回滚。
 
 ## 系统工具与自托管应用
 
