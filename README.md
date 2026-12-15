@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 124 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 131 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,10 +20,10 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（26 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（16 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
 - [AI 应用](#ai-应用)（13 个）
-- [开发工具与效率](#开发工具与效率)（18 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（16 个）
+- [开发工具与效率](#开发工具与效率)（19 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（20 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（12 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
 - [学习资源与精选清单](#学习资源与精选清单)（11 个）
@@ -101,10 +101,14 @@
   免训练修改语言模型：去除审查、抑制废话和谄媚等（仓库已归档）。
 - **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · ★ 40.2k · Rust
   一条命令查清你的硬件能跑哪些模型，覆盖数百个模型与服务商。
+- **[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)** · ★ 33.6k · Python
+  百度开源 OCR：一次解析超长文档，主打长程文档理解。
 - **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.7k · Python
   Apple Silicon 上的 LLM 推理服务器，带连续批处理和 SSD 缓存，菜单栏管理。
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · ★ 19.0k · Rust
   把模型摊到 GPU、内存和 SSD 上运行的推理引擎，让日常电脑也能跑大模型。
+- **[k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice)** · ★ 18.4k · Python
+  高质量语音克隆 TTS，支持 600 多种语言。
 - **[cactus-compute/cactus](https://github.com/cactus-compute/cactus)** · ★ 15.4k · Python
   面向消费设备的端侧智能引擎，体积小，支持 Agent、语音和视觉。
 - **[FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)** · ★ 13.3k · C
@@ -173,6 +177,8 @@
   生成式 UI 的开放标准。
 - **[xtool-org/xtool](https://github.com/xtool-org/xtool)** · ★ 18.0k · Swift
   跨平台 Xcode 替代品，在 Linux/Windows/macOS 上构建部署 iOS 应用。
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** · ★ 8,536 · Rust
+  用 Rust 重写的 Visual Studio Code。
 - **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** · ★ 7,482 · Rust
   找出命令慢在哪 5%，在副本里尝试优化并用数据证明省了多少时间。
 - **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** · ★ 7,037 · Rust
@@ -211,16 +217,22 @@
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
   兼容层：在 Windows 上原生运行 Xbox Series 游戏（需自备游戏文件）。
+- **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** · ★ 13,875 · Rust
+  Rust + GPUI 打造的 Windows 文件浏览器，主打快、不等待。
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** · ★ 13.8k · C++
   轻量级跨平台远程桌面软件，支持 Web 客户端访问。
 - **[tiann/iDroid](https://github.com/tiann/iDroid)** · ★ 11.6k · C++
   主打「打开应用，你就在 iOS 里」的 iOS 应用运行方案。
+- **[gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)** · ★ 10,544 · Rust
+  Rust 文件管理器（Windows/macOS）：标签页、双窗格、压缩包当文件夹打开，替代资源管理器与 Finder。
 - **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** · ★ 8,600 · Rust
   干净室重写的开源 Rust Linux 内核驱动，替代 NVIDIA 闭源驱动。
 - **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** · ★ 8,200 · HLSL
   高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器。
 - **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** · ★ 7,320 · C++
   在 Windows 上以独立窗口运行 macOS 应用，带 Xcode 与 iOS 模拟器支持。
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** · ★ 5,100 · C
+  极低延迟远程桌面：0.5 MB 原生主机，经 Tailscale 与局域网连接。
 - **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** · ★ 4,711 · TypeScript
   可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道和群发。
 - **[flectar/mail](https://github.com/flectar/mail)** · ★ 4,342 · Rust
@@ -229,6 +241,8 @@
   开源自托管客服工单系统，单文件部署，Intercom/Zendesk 的轻量替代。
 - **[anshpay/simbox](https://github.com/anshpay/simbox)** · ★ 3,132 · Python
   在 Linux 上近原生速度运行苹果生态模拟器（iOS/iPadOS/watchOS/tvOS），无需 Mac。
+- **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** · ★ 2,199 · Swift
+  在 x86-64 Windows 上以窗口应用运行完整 iOS：QEMU 虚拟 iPhone，Vulkan GPU 渲染。
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** · ★ 2,128 · Rust
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
 - **[ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)** · ★ 811 · Kotlin
