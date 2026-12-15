@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 134 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 137 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,11 +19,11 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（28 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（30 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
 - [AI 应用](#ai-应用)（13 个）
 - [开发工具与效率](#开发工具与效率)（20 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（20 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（12 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
 - [学习资源与精选清单](#学习资源与精选清单)（11 个）
@@ -79,6 +79,8 @@
   微软的 Agent 框架实验：只保留一个 bash 工具和约 200 词的提示词。
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** · ★ 10.3k · Python
   可完全离线运行的 Python Agent 框架，面向注重隐私的团队和个人电脑。
+- **[openai/plugins](https://github.com/openai/plugins)** · ★ 8,878 · JavaScript
+  OpenAI 官方的插件仓库。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
   MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
@@ -92,6 +94,8 @@
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
+- **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
+  基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
 ## AI 模型、推理与训练
 
@@ -251,6 +255,8 @@
   在 x86-64 Windows 上以窗口应用运行完整 iOS：QEMU 虚拟 iPhone，Vulkan GPU 渲染。
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** · ★ 2,128 · Rust
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
+- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** · ★ 1,436 · Rust
+  快速、原生的 Microsoft Teams 聊天客户端。
 - **[ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)** · ★ 811 · Kotlin
   Android 的 LSPosed 模块，守护设备区域与环境设置。
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
