@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 139 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 143 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -21,8 +21,8 @@
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（31 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
-- [AI 应用](#ai-应用)（13 个）
-- [开发工具与效率](#开发工具与效率)（20 个）
+- [AI 应用](#ai-应用)（16 个）
+- [开发工具与效率](#开发工具与效率)（21 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（13 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
@@ -144,6 +144,8 @@
 
 语音、视频、游戏、办公等直接面向使用场景的 AI 产品。
 
+- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** · ★ 128.5k · Python
+  开源全本地 ElevenLabs 替代品：语音克隆、声音设计、视频配音、听写转录与有声书制作，支持 646 种语言。
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · ★ 102.8k · TypeScript
   HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，也能配合 Claude Code、Codex 剪辑和复刻视频。
 - **[bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** · ★ 64.6k · Python
@@ -152,8 +154,12 @@
   开源 AI 视频剪辑桌面工具，把长视频自动剪成带字幕封面的短视频。
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** · ★ 11.0k · Python
   开源客户开发平台，跑在自己的 Claude/ChatGPT 套餐上，找公司和决策人、验证邮箱。
+- **[wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)** · ★ 10.4k · TypeScript
+  AI 图像与视频生成工作室：一条提示栏调用各模型自有设置，成品统一收进画廊。
 - **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** · ★ 8,596 · TypeScript
   桌面端一站式本地 AI 工作室：聊天、生图、生视频和编程 Agent，一个应用搞定。
+- **[VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator)** · ★ 8,089 · TypeScript
+  实时语音到语音同声传译开源方案，覆盖 Web、iOS、macOS 与 Android，可接 Luna API、OpenAI Realtime 与 Gemini Live。
 - **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** · ★ 7,042 · JavaScript
   把想学的内容变成互动游戏的 AI 学习平台，港大团队出品。
 - **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · ★ 6,835 · TypeScript
@@ -193,6 +199,8 @@
   找出命令慢在哪 5%，在副本里尝试优化并用数据证明省了多少时间。
 - **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** · ★ 7,037 · Rust
   程序化视频渲染框架，主打速度。
+- **[bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)** · ★ 6,807 · TypeScript
+  React 开源玻璃控件：按钮、开关与滑块都是带弹簧物理的 WebGL 折射透镜。
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** · ★ 6,412 · Rust
   Rust 的 GPU 加速 UI 框架，结合即时与保留两种模式，Zed 编辑器同源。
 - **[google/anneal](https://github.com/google/anneal)** · ★ 4,550 · Lean
