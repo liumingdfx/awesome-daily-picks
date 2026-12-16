@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 147 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 153 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,13 +20,13 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（32 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（19 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（20 个）
 - [AI 应用](#ai-应用)（16 个）
-- [开发工具与效率](#开发工具与效率)（22 个）
+- [开发工具与效率](#开发工具与效率)（24 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（14 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（15 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
-- [学习资源与精选清单](#学习资源与精选清单)（11 个）
+- [学习资源与精选清单](#学习资源与精选清单)（13 个）
 - [其他新兴实验](#其他新兴实验)（6 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
@@ -132,6 +132,8 @@
   低延迟 LLM 推理，内置检索，面向语音、Web 和长时运行的 Agent。
 - **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** · ★ 3,471 · Python
   面向 AWS Trainium 的生产级 LLM 推理引擎，基于 vLLM。
+- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** · ★ 3,297 · Python
+  社区维护的 vLLM 华为昇腾硬件插件。
 - **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** · ★ 3,150 · C++
   让加速器内核直接读写 NVMe SSD 上的数据块，MiniMax 出品的存储直通方案。
 - **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** · ★ 3,107
@@ -191,6 +193,8 @@
   把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。
 - **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ★ 63.6k · TypeScript
   Chrome DevTools 的 MCP 服务器，让编程 Agent 能调试浏览器。
+- **[gofiber/fiber](https://github.com/gofiber/fiber)** · ★ 40.5k · Go
+  受 Express 启发的 Go Web 框架。
 - **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · ★ 33.3k · JavaScript
   把任意网站变成 CLI，并为 AI Agent 自动化已登录的 Chrome。
 - **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ★ 23.5k · Rust
@@ -215,6 +219,8 @@
   OpenAI 的 MCP 文件系统工具。
 - **[anomalyco/tear](https://github.com/anomalyco/tear)** · ★ 1,745 · TypeScript
   确定性仿真与基于模型的测试工具，用来验证代码行为。
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** · ★ 1,668 · C#
+  开源 C#/.NET IDE，基于 Avalonia，含 Roslyn 编辑器、调试器、性能分析与 MCP 服务。
 - **[anomalyco/blood](https://github.com/anomalyco/blood)** · ★ 1,560
   安全的系统编程语言：零 unsafe、带类型效应与值语义，自带自举编译器。
 - **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** · ★ 1,302 · C++
@@ -293,6 +299,8 @@
   面向 Web 应用和 API 的 AI 渗透测试工具，会实际执行利用来证明漏洞。
 - **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · ★ 40.4k · Go
   AI 自主渗透测试系统，可自托管、不绑模型，发现带证据。
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** · ★ 40.3k · Go
+  扫描容器、Kubernetes、代码仓库与云环境中的漏洞、误配置、密钥与 SBOM。
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · ★ 38.1k · Python
   Claude Code 漏洞挖掘与红队技能包，含 85 个技能和大量已披露报告模式。
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** · ★ 34.0k · TypeScript
@@ -344,8 +352,12 @@
   从零学 AI 工程的系统教程：学、做、再分享。
 - **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** · ★ 78.0k · Jupyter Notebook
   OpenAI 官方 API 使用示例与指南合集。
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** · ★ 70.7k · HTML
+  从 vibe coding 到 agentic engineering 的 Claude Code 最佳实践指南。
 - **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** · ★ 12.7k · CSS
   AI 副业赚钱方法大集合，教你用 AI 做副业项目。
+- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** · ★ 10.7k · Python
+  面向学习者的生产级 Agentic RAG 课程，动手搭建 arXiv 论文研究助手。
 - **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** · ★ 4,514 · Python
   Claude 交易相关资源的精选清单。
 - **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** · ★ 2,729 · Python
