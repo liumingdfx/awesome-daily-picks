@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 143 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 147 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,12 +19,12 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（31 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（18 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（32 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（19 个）
 - [AI 应用](#ai-应用)（16 个）
-- [开发工具与效率](#开发工具与效率)（21 个）
+- [开发工具与效率](#开发工具与效率)（22 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（13 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（14 个）
 - [金融、量化与数据](#金融量化与数据)（6 个）
 - [学习资源与精选清单](#学习资源与精选清单)（11 个）
 - [其他新兴实验](#其他新兴实验)（6 个）
@@ -99,6 +99,9 @@
 - **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
   基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
+- **[IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill)** · ★ 502
+  Claude 购车谈判技能：把买车变成调研与邮件竞价，同时向多家经销商询价、只认含税总价，避开展厅谈判套路。
+
 ## AI 模型、推理与训练
 
 本地推理引擎、模型训练与微调工具，以及模型本身。
@@ -139,6 +142,9 @@
   通用大脑基础模型，一个模型处理 EEG、MEG、iEEG、fMRI 和 fNIRS 等脑信号。
 - **[weightspacelabs/theta](https://github.com/weightspacelabs/theta)** · ★ 741 · Python
   面向神经网络本身的基础模型。
+
+- **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
+  对热帖「I Have Solved JEPA / Platonic INTACT」的非官方复现与实证审计，含基准套件与技术报告（非原作者官方发布）。
 
 ## AI 应用
 
@@ -215,6 +221,9 @@
   630 种动画风格与 15 部长片的 C++ 示例集，可挑风格、拆镜头再改成自己的场景。
 - **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** · ★ 1,247
   构建软件工厂的开放声明式规范。
+- **[SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree)** · ★ 776 · JavaScript
+  TreeGen Studio：在浏览器里程序化生成树木、植物与整个场景，可导出到 Unity、Unreal、Godot、Blender 或 Three.js。
+
 - **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · ★ 686 · Python
   把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。
 
@@ -296,6 +305,9 @@
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
   为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。
+- **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** · ★ 1,351 · Objective-C
+  安全研究：iOS 15.0–27.3（RC）沙箱逃逸（0day），可读写 mobile 拥有的容器、媒体与 Library 目录。
+
 - **[erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)** · ★ 794 · Python
   把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新、IP 排位、自动换班。
 
