@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 164 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 166 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -21,9 +21,9 @@
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（36 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（20 个）
-- [AI 应用](#ai-应用)（18 个）
+- [AI 应用](#ai-应用)（19 个）
 - [开发工具与效率](#开发工具与效率)（25 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（22 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（16 个）
 - [金融、量化与数据](#金融量化与数据)（7 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
@@ -195,6 +195,8 @@
 
 - **[azakhary/humanoit](https://github.com/azakhary/humanoit)** · ★ 638 · JavaScript
   开源 3D 角色编辑器，支持身体与面部雕刻、发丝级毛发梳理、服装设计与动画。
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** · ★ 571 · TypeScript
+  开源 Higgsfield 与 LibTV 替代：200+ 爆款短剧与动态漫模板、一键可复刻工作流，为 20+ 编程 Agent 而建。
 - **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** · ★ 526 · TypeScript
   开源 Higgsfield 与 LibTV 替代品：200 多个爆款短剧与动态漫模板，一键复刻工作流，面向多种编程 Agent。
 
@@ -301,6 +303,9 @@
   Android 的 LSPosed 模块，守护设备区域与环境设置。
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
   iOS 钱包卡面、状态栏与系统界面定制工具。
+
+- **[VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · ★ 502 · Rust
+  VODKA（Xbox Series 兼容层）的 AMD Radeon 显卡适配版，fork 自 skuza-oss/vodka，早期阶段，已在 RX 7900 XTX 上测试。
 
 ## 基础设施、安全与运维
 
