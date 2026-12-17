@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 168 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 170 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,9 +19,9 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（36 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（37 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（21 个）
-- [AI 应用](#ai-应用)（20 个）
+- [AI 应用](#ai-应用)（21 个）
 - [开发工具与效率](#开发工具与效率)（25 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（22 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（16 个）
@@ -85,6 +85,8 @@
   OpenAI 官方的插件仓库。
 - **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · ★ 7,520 · JavaScript
   前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
+- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** · ★ 5,602 · Python
+  Google 官方的 Gemini 技能集，涵盖 Gemini API、SDK 以及模型与智能体交互的使用技能。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
   MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
@@ -166,6 +168,8 @@
   开源全本地 ElevenLabs 替代品：语音克隆、声音设计、视频配音、听写转录与有声书制作，支持 646 种语言。
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · ★ 102.8k · TypeScript
   HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，也能配合 Claude Code、Codex 剪辑和复刻视频。
+- **[commaai/openpilot](https://github.com/commaai/openpilot)** · ★ 64.9k · Python
+  comma.ai 的机器人操作系统，目前可为 300 多款受支持车型升级驾驶辅助系统。
 - **[bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** · ★ 64.6k · Python
   B 站开源的少样本语音克隆 TTS，1 分钟语音就能训练出不错的合成模型。
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** · ★ 24.1k · Python
