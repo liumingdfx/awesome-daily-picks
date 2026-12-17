@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 155 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 163 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（33 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（36 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（20 个）
-- [AI 应用](#ai-应用)（16 个）
-- [开发工具与效率](#开发工具与效率)（24 个）
+- [AI 应用](#ai-应用)（17 个）
+- [开发工具与效率](#开发工具与效率)（25 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（21 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（15 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（16 个）
 - [金融、量化与数据](#金融量化与数据)（7 个）
-- [学习资源与精选清单](#学习资源与精选清单)（13 个）
-- [其他新兴实验](#其他新兴实验)（6 个）
+- [学习资源与精选清单](#学习资源与精选清单)（14 个）
+- [其他新兴实验](#其他新兴实验)（7 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -67,6 +67,8 @@
   OpenAI 官方的 Codex Skills 目录，收录可直接安装的技能包。
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ★ 24.4k · Python
   在聊天里干活的 AI Agent 平台，支持 Discord、Slack、Telegram、企业微信等机器人接入。
+- **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** · ★ 24.0k · Python
+  数字生命卡兹克开源的 AI Skills 合集，含多模型协作、存储分析、写作等技能，支持 Claude Code、Codex 等 40+ Agent。
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** · ★ 23.5k · Python
   桌面应用加 Agent 框架 SDK，用来做调研、写作、审代码等日常任务，可自选云端或本地模型。
 - **[google/artemis](https://github.com/google/artemis)** · ★ 19.0k · Python
@@ -81,6 +83,8 @@
   可完全离线运行的 Python Agent 框架，面向注重隐私的团队和个人电脑。
 - **[openai/plugins](https://github.com/openai/plugins)** · ★ 8,878 · JavaScript
   OpenAI 官方的插件仓库。
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · ★ 7,520 · JavaScript
+  前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
   MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
@@ -98,6 +102,8 @@
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
+- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** · ★ 507 · Go
+  OpenAI Skydive 的开源替代：语音优先、本地优先的电脑操作 harness，为 Claude Code、Codex 等编程 Agent 提供语音交互。
 - **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
   基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
@@ -187,6 +193,9 @@
 - **[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)** · ★ 697 · Python
   估算论文在 ICLR、NeurIPS、ICML 等顶级 AI 会议的录用概率并给出定位建议。
 
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** · ★ 638 · JavaScript
+  开源 3D 角色编辑器，支持身体与面部雕刻、发丝级毛发梳理、服装设计与动画。
+
 ## 开发工具与效率
 
 编辑器组件、CLI、图表与构建工具，帮开发者提效的东西。
@@ -215,6 +224,8 @@
   React 开源玻璃控件：按钮、开关与滑块都是带弹簧物理的 WebGL 折射透镜。
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** · ★ 6,412 · Rust
   Rust 的 GPU 加速 UI 框架，结合即时与保留两种模式，Zed 编辑器同源。
+- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** · ★ 5,816 · TypeScript
+  Google Antigravity 的非侵入式 MCP 加速插件，减少 LLM 轮次、Token 配额与上传流量且不影响原生界面。
 - **[google/anneal](https://github.com/google/anneal)** · ★ 4,550 · Lean
   用 Lean 4 对 Rust 程序做形式化验证，Google 出品。
 - **[openai/mcpfs](https://github.com/openai/mcpfs)** · ★ 3,906 · Rust
@@ -311,6 +322,8 @@
   面向红队的自主攻击 Agent。
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
   OSINT 工具，按用户名和邮箱在社交网络上搜索账号。
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** · ★ 10.1k · Python
+  免费开源 Python 脚本，代用户向数据经纪商发送退出与删除个人数据的请求。
 - **[weave-os/router](https://github.com/weave-os/router)** · ★ 6,449 · Go
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
@@ -372,6 +385,8 @@
   量化交易双路径合集：从零学量化，或用 AI 交易 Agent 团队直接上手。
 - **[lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings)** · ★ 520 · HTML
   AI API 网关与中转服务商排名对比清单，覆盖 OpenAI、Claude、Codex、GPT 等接口的第三方代理。
+- **[flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)** · ★ 518 · JavaScript
+  收录人们用 GPT-6.3 Astra 在 X 上做出的 2,908 件作品及 46 个资源，附封面、视频与制作方法，可用内置技能检索。
 - **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** · ★ 510 · Python
   GPT 代码生成视频技能包：整合 662 个开源 AI 纯代码视频技能与 10 大分类手册，支持反推视频提示词与逆向拆解，适用于 GPT、Claude、Gemini 等模型。
 - **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)** · ★ 501 · Python
@@ -388,6 +403,8 @@
   追踪 GTA VI 在 PC 上运行进展的社区移植/模拟动态站（仓库已归档）。
 - **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** · ★ 7,512 · Assembly
   裸机 UEFI Ring-0 的 AI 操作系统，纯汇编写成，在单张 RTX 3090 上跑大模型。
+- **[AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)** · ★ 6,622 · C
+  把 XNU 作为可加载内核模块跑在 Linux 里，为 arm64 Linux 提供 macOS 个性层。
 - **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · ★ 1,219 · Rust
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
 - **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
