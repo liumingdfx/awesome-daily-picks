@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 166 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 168 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,8 +20,8 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（36 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（20 个）
-- [AI 应用](#ai-应用)（19 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（21 个）
+- [AI 应用](#ai-应用)（20 个）
 - [开发工具与效率](#开发工具与效率)（25 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（22 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（16 个）
@@ -153,6 +153,8 @@
 - **[weightspacelabs/theta](https://github.com/weightspacelabs/theta)** · ★ 741 · Python
   面向神经网络本身的基础模型。
 
+- **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** · ★ 524 · Python
+  Caramel-2，能在 MacBook 上本地运行的语音模型。
 - **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
   对热帖「I Have Solved JEPA / Platonic INTACT」的非官方复现与实证审计，含基准套件与技术报告（非原作者官方发布）。
 
@@ -190,6 +192,8 @@
   把一张平面图拆层做成 60fps 的 2.5D 视差短片，带真实景深和自动补全遮挡。
 - **[bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api)** · ★ 804 · Python
   Nano Banana 3 的 Python、Node.js 与 cURL 客户端，支持透明 PNG、图层、SVG 和 8K。
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** · ★ 776 · JavaScript
+  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型。
 - **[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)** · ★ 697 · Python
   估算论文在 ICLR、NeurIPS、ICML 等顶级 AI 会议的录用概率并给出定位建议。
 
