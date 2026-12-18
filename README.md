@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 176 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 182 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,13 +19,13 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（41 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（21 个）
-- [AI 应用](#ai-应用)（21 个）
-- [开发工具与效率](#开发工具与效率)（25 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（42 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（22 个）
+- [AI 应用](#ai-应用)（23 个）
+- [开发工具与效率](#开发工具与效率)（26 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（23 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（17 个）
-- [金融、量化与数据](#金融量化与数据)（7 个）
+- [金融、量化与数据](#金融量化与数据)（8 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
 - [其他新兴实验](#其他新兴实验)（7 个）
 - [参与贡献](#参与贡献)
@@ -106,6 +106,8 @@
   macOS 语音加屏幕 Agent：开口说话它就动手点击，可搭配任意模型使用。
 - **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** · ★ 532 · Python
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
+- **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** · ★ 530 · TypeScript
+  以愿望驱动编程的 Agent 原生全栈构建器，面向 Cloudflare Workers、D1、R2、支付与 A7s Analytics，主打生产级产品。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** · ★ 510 · PowerShell
@@ -149,6 +151,8 @@
   为 NVIDIA Blackwell 优化的本地推理引擎。
 - **[usemoss/moss](https://github.com/usemoss/moss)** · ★ 5,620 · Python
   低延迟 LLM 推理，内置检索，面向语音、Web 和长时运行的 Agent。
+- **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** · ★ 3,633 · Python
+  NVIDIA 的 PhysicsNeMo 开源框架，用于研究、实现、训练与部署前沿 Physics-AI 模型。
 - **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** · ★ 3,471 · Python
   面向 AWS Trainium 的生产级 LLM 推理引擎，基于 vLLM。
 - **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** · ★ 3,297 · Python
@@ -187,6 +191,8 @@
   开源客户开发平台，跑在自己的 Claude/ChatGPT 套餐上，找公司和决策人、验证邮箱。
 - **[wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)** · ★ 10.4k · TypeScript
   AI 图像与视频生成工作室：一条提示栏调用各模型自有设置，成品统一收进画廊。
+- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** · ★ 10.2k · Rust
+  开源、本地优先的私密会议 AI 笔记本：无机器人入会、本地 SQLite、自带密钥，Granola 的原生 Rust/GPUI 替代。
 - **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** · ★ 8,596 · TypeScript
   桌面端一站式本地 AI 工作室：聊天、生图、生视频和编程 Agent，一个应用搞定。
 - **[VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator)** · ★ 8,089 · TypeScript
@@ -197,6 +203,8 @@
   面向 Unity/Unreal 的游戏开发 Agent 工具集，支持多种编程 Agent。
 - **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** · ★ 6,258 · Python
   在自己电脑或手机上跑无审查 AI：自动检测设备、选模型并装进 Ollama。
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** · ★ 3,250 · TypeScript
+  用代码生成电影感发布影片与动态设计，由你的编程 Agent 执导。
 - **[Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)** · ★ 3,178 · TypeScript
   WebGL2 的 Live2D 工作室，带面部追踪和 Agent 技能支持。
 - **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** · ★ 2,830 · JavaScript
@@ -225,6 +233,8 @@
   把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。
 - **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ★ 63.6k · TypeScript
   Chrome DevTools 的 MCP 服务器，让编程 Agent 能调试浏览器。
+- **[php/php-src](https://github.com/php/php-src)** · ★ 41.9k · C
+  PHP 解释器官方源码。
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** · ★ 40.5k · Go
   受 Express 启发的 Go Web 框架。
 - **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · ★ 33.3k · JavaScript
@@ -379,6 +389,8 @@
   金融市场语言的基础模型，用行情序列做预测。
 - **[sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X)** · ★ 9,276 · Python
   A 股自动选股系统，多种技术形态扫描，收盘后运行并推送飞书。
+- **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** · ★ 3,787 · Java
+  面向数据与 AI 的开放多模态目录（Catalog）。
 - **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** · ★ 3,780 · Python
   量化交易背后的数学：10 个层级、50 个公式、148 个带测试的 Python 函数。
 - **[11charts/11charts-app](https://github.com/11charts/11charts-app)** · ★ 766
