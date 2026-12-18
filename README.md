@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 170 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 172 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（37 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（39 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（21 个）
 - [AI 应用](#ai-应用)（21 个）
 - [开发工具与效率](#开发工具与效率)（25 个）
@@ -96,6 +96,10 @@
   实验性开源桌面 Agent，OpenAI Skydive 的替代方案，支持 macOS、Windows 与 Linux，可用语音或文字操控桌面。
 - **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
   给 Claude Code、Codex 和 Cursor 用的图标技能：匹配现有图标风格，或从零绘制成套图标。
+- **[xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)** · ★ 609 · Python
+  供 Claude Code、Codex 等 Agent 操作的科研论文图表绘制工具，自动生成论文图与表格。
+- **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)** · ★ 589 · Python
+  Agent 技能：手机拍摄一处空间后在 Blender 里按真实尺寸还原，先测量、猜测部分明确标注。
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · ★ 567 · Rust
   仅 16 MB 的 Rust 桌面 Agent，OpenAI Skydive 的开源替代，支持 Linux/Windows/macOS，可接 DeepSeek、Gemini Live、Ollama 等模型并提供 stdio MCP。
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ★ 537 · Python
