@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 183 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 186 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,13 +19,13 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（42 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（43 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（22 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（26 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（23 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（17 个）
-- [金融、量化与数据](#金融量化与数据)（8 个）
+- [金融、量化与数据](#金融量化与数据)（10 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
 - [其他新兴实验](#其他新兴实验)（8 个）
 - [参与贡献](#参与贡献)
@@ -102,6 +102,8 @@
   Agent 技能：手机拍摄一处空间后在 Blender 里按真实尺寸还原，先测量、猜测部分明确标注。
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · ★ 567 · Rust
   仅 16 MB 的 Rust 桌面 Agent，OpenAI Skydive 的开源替代，支持 Linux/Windows/macOS，可接 DeepSeek、Gemini Live、Ollama 等模型并提供 stdio MCP。
+- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** · ★ 555 · Go
+  约 30 MB 的 Go 桌面 Agent，OpenAI Skydive 的开源替代，支持 macOS、Windows 与 Linux，实时语音、屏幕标注、默认只读，可自带模型密钥并提供 MCP。
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ★ 537 · Python
   macOS 语音加屏幕 Agent：开口说话它就动手点击，可搭配任意模型使用。
 - **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** · ★ 532 · Python
@@ -395,9 +397,14 @@
   量化交易背后的数学：10 个层级、50 个公式、148 个带测试的 Python 函数。
 - **[11charts/11charts-app](https://github.com/11charts/11charts-app)** · ★ 766
   免费的加密市场订单流终端，提供足迹图、Delta 簇、CVD、TPO、DOM 与逐笔回放，支持 Windows 和 macOS。
+- **[bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis)** · ★ 580 · Python
+  美股投资组合分析工具（CLI + Python）：CAGR、夏普比率、最大回撤、有效前沿、蒙特卡洛、风险平价与再平衡，Yahoo Finance 实时价格、无需 API 密钥。
+  ⚠️ 疑似刷星：星标/复刻比约 145（580 星仅 4 个 fork，正常热门项目多在 5–30），open issue 0 个，星标数谨慎参考。
 - **[philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet)** · ★ 518 · TypeScript
   加密货币钱包原型：后量子 ML-DSA-65 签名、AES-256 加密，主打隐私架构。
   ⚠️ 疑似刷星：星标/复刻比约 173（正常热门项目多在 5–30），open issue 0 个，星标数谨慎参考。
+- **[xuliang2024/lowb](https://github.com/xuliang2024/lowb)** · ★ 513 · TypeScript
+  AI 订阅卡网比价与 API 中转站监控：聚合 1,400+ 发卡站报价，对比主流 AI 订阅最低价、90 天价格历史与中转站可用率，带 AI Agent 采购 CLI。
 
 ## 学习资源与精选清单
 
