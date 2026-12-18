@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 173 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 175 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,12 +19,12 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（39 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（40 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（21 个）
 - [AI 应用](#ai-应用)（21 个）
 - [开发工具与效率](#开发工具与效率)（25 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（23 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（16 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（17 个）
 - [金融、量化与数据](#金融量化与数据)（7 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
 - [其他新兴实验](#其他新兴实验)（7 个）
@@ -110,6 +110,9 @@
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** · ★ 507 · Go
   OpenAI Skydive 的开源替代：语音优先、本地优先的电脑操作 harness，为 Claude Code、Codex 等编程 Agent 提供语音交互。
+- **[jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive)** · ★ 506 · JavaScript
+  京东未来研究院的统一 Anything-Use Agent 框架，用语音实时、可打断地控制电脑、手机与机器人。
+  ⚠️ 疑似刷星：星标/复刻比约 101（506 星仅 5 个 fork，正常热门项目多在 5–30），open issue 仅 3 个，星标数谨慎参考
 - **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
   基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
@@ -355,6 +358,8 @@
 - **[erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)** · ★ 794 · Python
   把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新、IP 排位、自动换班。
 
+- **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · ★ 506 · Java
+  面向人与 AI Agent 的企业级身份、RBAC 与网关治理平台，支持 OIDC/JWT、令牌交换、sk_live 密钥及 APISIX 与 MCP 网关。
 - **[Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)** · ★ 503 · Python
   面向闭源自托管软件的自主多 Agent 0-day 漏洞研究系统，支持真实部署、RCE 在线验证与完整推理轨迹。
 - **[ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)** · ★ 502 · Python
