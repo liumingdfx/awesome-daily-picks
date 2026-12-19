@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 196 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 204 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,13 +19,13 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（46 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（23 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（48 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（25 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（28 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（25 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（17 个）
-- [金融、量化与数据](#金融量化与数据)（10 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（27 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（18 个）
+- [金融、量化与数据](#金融量化与数据)（11 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
 - [其他新兴实验](#其他新兴实验)（10 个）
 - [参与贡献](#参与贡献)
@@ -63,6 +63,8 @@
   给 AI Agent 与应用用的记忆层基础设施，让上下文能跨会话持久保存。
 - **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** · ★ 51.9k · Dart
   把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** · ★ 51.8k · Python
+  3,823+ 个可复用 AI Agent 技能合集，支持 Claude Code、Codex、Cursor 与 Gemini CLI，带本地目录发现与计划预览。
 - **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** · ★ 48.3k · Python
   开源个人 AI 助手与 Agent 框架，能规划任务、调用工具技能，带记忆自我进化。
 - **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ★ 39.1k · JavaScript
@@ -130,6 +132,8 @@
 
 - **[IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill)** · ★ 502
   Claude 购车谈判技能：把买车变成调研与邮件竞价，同时向多家经销商询价、只认含税总价，避开展厅谈判套路。
+- **[voyager-so/physika](https://github.com/voyager-so/physika)** · ★ 502 · Python
+  面向 AI Agent 的物理引擎，为 Blender 提供刚体、断裂与破坏模拟，宣称比 Blender 烘焙更快更准。
 
 ## AI 模型、推理与训练
 
@@ -149,6 +153,8 @@
   百度开源 OCR：一次解析超长文档，主打长程文档理解。
 - **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.7k · Python
   Apple Silicon 上的 LLM 推理服务器，带连续批处理和 SSD 缓存，菜单栏管理。
+- **[antirez/ds4](https://github.com/antirez/ds4)** · ★ 24.7k · C
+  DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 与 ROCm。
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · ★ 19.0k · Rust
   把模型摊到 GPU、内存和 SSD 上运行的推理引擎，让日常电脑也能跑大模型。
 - **[k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice)** · ★ 18.4k · Python
@@ -171,6 +177,8 @@
   让加速器内核直接读写 NVMe SSD 上的数据块，MiniMax 出品的存储直通方案。
 - **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** · ★ 3,107
   通义千问的多模态模型，用共享代码表示生成视觉、语言和音频。
+- **[google/GNM](https://github.com/google/GNM)** · ★ 2,275 · Python
+  Google 开源的参数化人体模型与感知技术栈生态，首发 GNM Head 头部模型。
 - **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** · ★ 2,010 · Python
   在自己电脑上用文字生成整首歌的音乐模型，流式生成速度比播放还快。
 - **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** · ★ 1,554 · Jupyter Notebook
@@ -303,12 +311,16 @@
 
 - **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · ★ 157.5k · C
   在电脑上显示并控制安卓设备，低延迟投屏与录屏的经典工具。
+- **[immich-app/immich](https://github.com/immich-app/immich)** · ★ 121.9k · TypeScript
+  高性能自托管照片与视频管理方案，可替代云相册。
 - **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** · ★ 42.5k · C++
   跨平台 BitTorrent 下载客户端，无广告、功能完整。
 - **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · ★ 18.1k · Rust
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
   兼容层：在 Windows 上原生运行 Xbox Series 游戏（需自备游戏文件）。
+- **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** · ★ 14.7k · Swift
+  自制「AirTag」框架，借苹果 Find My 网络追踪个人蓝牙设备。
 - **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** · ★ 13,875 · Rust
   Rust + GPUI 打造的 Windows 文件浏览器，主打快、不等待。
 - **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** · ★ 13.8k · C++
@@ -372,6 +384,8 @@
   Claude Code 漏洞挖掘与红队技能包，含 85 个技能和大量已披露报告模式。
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** · ★ 34.0k · TypeScript
   开源的密钥、证书与访问管理平台。
+- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · ★ 15.4k · Python
+  MCP 安全代理服务器，让 AI Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.9k · Python
   面向红队的自主攻击 Agent。
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
@@ -405,6 +419,8 @@
   AI 对冲基金团队：多个 Agent 分工做投资分析。
 - **[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)** · ★ 49.1k · Python
   金融市场语言的基础模型，用行情序列做预测。
+- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** · ★ 40.3k · Python
+  港大数据科学实验室的个人交易 Agent，用自然语言驱动量化交易研究。
 - **[sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X)** · ★ 9,276 · Python
   A 股自动选股系统，多种技术形态扫描，收盘后运行并推送飞书。
 - **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** · ★ 3,787 · Java
