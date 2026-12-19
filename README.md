@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 194 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 196 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,11 +19,11 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（45 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（46 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（23 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（28 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（24 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（25 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（17 个）
 - [金融、量化与数据](#金融量化与数据)（10 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
@@ -116,6 +116,8 @@
   以愿望驱动编程的 Agent 原生全栈构建器，面向 Cloudflare Workers、D1、R2、支付与 A7s Analytics，主打生产级产品。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
+- **[fundotinc/joyride](https://github.com/fundotinc/joyride)** · ★ 512 · Kotlin
+  面向原生 Android 的 Skydive 前台原型，把电脑操作 Agent 的思路带到手机端。
 - **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** · ★ 510 · PowerShell
   按 OpenAI 工程师推荐的方式配置 GPT-6.3 Astra，附完整 AGENTS.md，一键安装解锁其全部能力。
 - **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** · ★ 507 · Go
@@ -349,6 +351,8 @@
 
 - **[VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · ★ 502 · Rust
   VODKA（Xbox Series 兼容层）的 AMD Radeon 显卡适配版，fork 自 skuza-oss/vodka，早期阶段，已在 RX 7900 XTX 上测试。
+- **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)** · ★ 502 · Shell
+  番茄小说下载器与免费在线阅读器，单文件 CLI，同时提供 AI Agent Skill。
 
 ## 基础设施、安全与运维
 
