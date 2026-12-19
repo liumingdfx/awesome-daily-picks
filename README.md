@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 186 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 194 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（43 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（22 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（45 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（23 个）
 - [AI 应用](#ai-应用)（23 个）
-- [开发工具与效率](#开发工具与效率)（26 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（23 个）
+- [开发工具与效率](#开发工具与效率)（28 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（24 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（17 个）
 - [金融、量化与数据](#金融量化与数据)（10 个）
 - [学习资源与精选清单](#学习资源与精选清单)（14 个）
-- [其他新兴实验](#其他新兴实验)（8 个）
+- [其他新兴实验](#其他新兴实验)（10 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -41,6 +41,8 @@
   Agent 技能框架加一套软件开发方法论，给编程 Agent 用的工作流规范。
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** · ★ 271.7k · Python
   Nous Research 的开源 Agent，主打能随使用不断成长、积累经验。
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ★ 221.7k · TypeScript
+  给 Agent 用的网页知识基础设施，把网页内容抓取成可供大模型使用的结构化数据。
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ★ 212.0k · JavaScript
   让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。
 - **[stablyai/orca](https://github.com/stablyai/orca)** · ★ 179.8k · TypeScript
@@ -57,6 +59,8 @@
   聚合免费额度，在终端、IDE 或手机上免费使用 Claude Code、Codex 等编程 Agent。
 - **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · ★ 72.6k · Python
   给 Agent 用的记忆系统，能从过去的交互里学习。
+- **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · ★ 70.7k · Python
+  给 AI Agent 与应用用的记忆层基础设施，让上下文能跨会话持久保存。
 - **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** · ★ 51.9k · Dart
   把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** · ★ 48.3k · Python
@@ -131,6 +135,8 @@
 
 - **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · ★ 83.9k · Python
   本地运行和训练大模型与扩散模型的 UI，支持 GGUF、MLX 等多种格式与模型。
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** · ★ 77.4k · Python
+  两小时从零训出 64M 参数大模型的开源项目，附完整训练流程。
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)** · ★ 62.6k · C++
   让大模型在普通消费级硬件上跑的推理引擎，一键安装，支持各家 CPU/GPU。
 - **[p-e-w/heretic](https://github.com/p-e-w/heretic)** 📦 · ★ 47.0k · Python
@@ -247,6 +253,8 @@
   生成式 UI 的开放标准。
 - **[xtool-org/xtool](https://github.com/xtool-org/xtool)** · ★ 18.0k · Swift
   跨平台 Xcode 替代品，在 Linux/Windows/macOS 上构建部署 iOS 应用。
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** · ★ 9,668 · Rust
+  Anthropic 的类 Rust 依赖类型语言研究预览，探索用类型系统表达程序依赖。
 - **[rokartur/rscode](https://github.com/rokartur/rscode)** · ★ 8,536 · Rust
   用 Rust 重写的 Visual Studio Code。
 - **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** · ★ 7,482 · Rust
@@ -278,7 +286,8 @@
 
 - **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · ★ 686 · Python
   把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。
-
+- **[facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss)** · ★ 535 · Objective-C++
+  Meta 的 macOS 设计与原型工具 Origami Studio 开源版，把界面想法做成可交互体验。
 - **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
   把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
@@ -328,6 +337,9 @@
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** · ★ 1,436 · Rust
   快速、原生的 Microsoft Teams 聊天客户端。
+- **[MURAD135/AgeBloom](https://github.com/MURAD135/AgeBloom)** · ★ 955 · HTML
+  多语言年龄计算器，带实时计数、生日倒计时和四种历法，在浏览器本地运行。
+  ⚠️ 疑似刷星：星标 955 但 fork 为 0、open issue 0，星标数谨慎参考
 - **[ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)** · ★ 811 · Kotlin
   Android 的 LSPosed 模块，守护设备区域与环境设置。
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
@@ -452,6 +464,8 @@
   裸机 UEFI Ring-0 的 AI 操作系统，纯汇编写成，在单张 RTX 3090 上跑大模型。
 - **[AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)** · ★ 6,622 · C
   把 XNU 作为可加载内核模块跑在 Linux 里，为 arm64 Linux 提供 macOS 个性层。
+- **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** · ★ 2,340 · Lua
+  《流放之路 2》离线配装规划器，计算技能 DPS、生命/魔力与天赋树等。
 - **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · ★ 1,219 · Rust
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
 - **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
@@ -461,6 +475,8 @@
   在 5 美元的 ESP32-S3 上实现 LTE：不用调制解调器芯片和实体 SIM 卡，把 Wi-Fi 射频变成软件定义 LTE 电话，带 SoftSIM、真实 IP 与 UDP/TCP 套接字。
 - **[lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)** · ★ 530 · JavaScript
   WebGL 2 体积云实验：种子化云形、动画气流与实时光照管线。
+- **[os6/nocamera](https://github.com/os6/nocamera)** · ★ 501 · Swift
+  不用摄像头、把物体贴到 MacBook 屏幕上就能读取其颜色的实验工具。
 
 ## 参与贡献
 
