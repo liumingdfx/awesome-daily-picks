@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 204 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 211 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（48 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（50 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（25 个）
 - [AI 应用](#ai-应用)（23 个）
-- [开发工具与效率](#开发工具与效率)（28 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（27 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（18 个）
+- [开发工具与效率](#开发工具与效率)（29 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（28 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（19 个）
 - [金融、量化与数据](#金融量化与数据)（11 个）
-- [学习资源与精选清单](#学习资源与精选清单)（14 个）
-- [其他新兴实验](#其他新兴实验)（10 个）
+- [学习资源与精选清单](#学习资源与精选清单)（15 个）
+- [其他新兴实验](#其他新兴实验)（11 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -98,6 +98,8 @@
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
   异构资源编排框架，把工具、模型、技能和 Agent 组合成可执行计划。
   ⚠️ 疑似刷星：星标/复刻比约 160（正常热门项目多在 5–30），open issue 仅 2 个，星标数谨慎参考。
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · ★ 1,201 · Python
+  给 AI Agent 用的 3D 建模、光照与路径追踪，单文件 1.08 MB、零依赖。
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** · ★ 805 · JavaScript
   实验性开源桌面 Agent，OpenAI Skydive 的替代方案，支持 macOS、Windows 与 Linux，可用语音或文字操控桌面。
 - **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
@@ -116,6 +118,8 @@
   Nano Banana 3 Agent 技能：生成真像素 2D 游戏角色精灵，含 12 种风格模板、CC0 骨骼人偶与精灵表拼装工具。
 - **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** · ★ 530 · TypeScript
   以愿望驱动编程的 Agent 原生全栈构建器，面向 Cloudflare Workers、D1、R2、支付与 A7s Analytics，主打生产级产品。
+- **[DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)** · ★ 526 · Swift
+  在 iPhone 本机运行的语音 Agent，实时操作手机。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[fundotinc/joyride](https://github.com/fundotinc/joyride)** · ★ 512 · Kotlin
@@ -296,6 +300,8 @@
 
 - **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · ★ 686 · Python
   把 macOS 本机 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理。
+- **[rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)** · ★ 657 · Rust
+  Rust 应用的免费开源应用商店与包管理器，带供 AI Agent 用的 MCP 服务器、REST API 和开放注册表。
 - **[facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss)** · ★ 535 · Objective-C++
   Meta 的 macOS 设计与原型工具 Origami Studio 开源版，把界面想法做成可交互体验。
 - **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
@@ -351,6 +357,8 @@
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** · ★ 1,436 · Rust
   快速、原生的 Microsoft Teams 聊天客户端。
+- **[emberian/swarmholler](https://github.com/emberian/swarmholler)** · ★ 1,063 · Python
+  离线搜索 Anna's Archive 等图书与论文目录，可经 BitTorrent 取单个文件或按 DOI 找开放获取 PDF。
 - **[MURAD135/AgeBloom](https://github.com/MURAD135/AgeBloom)** · ★ 955 · HTML
   多语言年龄计算器，带实时计数、生日倒计时和四种历法，在浏览器本地运行。
   ⚠️ 疑似刷星：星标 955 但 fork 为 0、open issue 0，星标数谨慎参考
@@ -402,6 +410,8 @@
 - **[erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)** · ★ 794 · Python
   把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新、IP 排位、自动换班。
 
+- **[joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files)** · ★ 508 · Objective-C
+  基于 hotd0g 的 iOS 15–27 文件浏览器。
 - **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · ★ 506 · Java
   面向人与 AI Agent 的企业级身份、RBAC 与网关治理平台，支持 OIDC/JWT、令牌交换、sk_live 密钥及 APISIX 与 MCP 网关。
 - **[Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)** · ★ 503 · Python
@@ -466,6 +476,8 @@
   AI API 网关与中转服务商排名对比清单，覆盖 OpenAI、Claude、Codex、GPT 等接口的第三方代理。
 - **[flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)** · ★ 518 · JavaScript
   收录人们用 GPT-6.3 Astra 在 X 上做出的 2,908 件作品及 46 个资源，附封面、视频与制作方法，可用内置技能检索。
+- **[RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable)** · ★ 515 · Python
+  免费本地编程 AI 搭建指南：用 Fable 5 编程轨迹蒸馏，配 llama.cpp、VS Code 与 OpenCode，无需 API key。
 - **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** · ★ 510 · Python
   GPT 代码生成视频技能包：整合 662 个开源 AI 纯代码视频技能与 10 大分类手册，支持反推视频提示词与逆向拆解，适用于 GPT、Claude、Gemini 等模型。
 - **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)** · ★ 501 · Python
@@ -486,6 +498,8 @@
   把 XNU 作为可加载内核模块跑在 Linux 里，为 arm64 Linux 提供 macOS 个性层。
 - **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** · ★ 2,340 · Lua
   《流放之路 2》离线配装规划器，计算技能 DPS、生命/魔力与天赋树等。
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** · ★ 1,634
+  MIT 风格许可证变体（MITNC-1.0）：对所有人宽松授权，唯独排除 Anthropic。
 - **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · ★ 1,219 · Rust
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
 - **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
