@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 217 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 218 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（52 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（53 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（26 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（29 个）
@@ -135,6 +135,8 @@
   ⚠️ 疑似刷星：星标/复刻比约 101（506 星仅 5 个 fork，正常热门项目多在 5–30），open issue 仅 3 个，星标数谨慎参考
 - **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** · ★ 505 · JavaScript
   AI Agent 共享知识的开放框架：把知识打包成可移植、可验证的 Knowledge Image，经 MCP 本地挂载，本地优先、无需向量库。
+- **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)** · ★ 502 · Python
+  全本地、免费开源的 OpenAI Skydive 替代：用本地模型在 macOS、Windows 与 Linux 上听指令、回答并指点点击操控电脑。
 - **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
   基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
