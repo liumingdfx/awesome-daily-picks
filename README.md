@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 219 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 225 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（53 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（56 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（26 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（29 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（30 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（19 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（21 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（16 个）
-- [其他新兴实验](#其他新兴实验)（11 个）
+- [其他新兴实验](#其他新兴实验)（12 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -69,6 +69,8 @@
   开源个人 AI 助手与 Agent 框架，能规划任务、调用工具技能，带记忆自我进化。
 - **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ★ 39.1k · JavaScript
   本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，省 token。
+- **[google-research/harness2](https://github.com/google-research/harness2)** · ★ 30.6k · Python
+  Google Research 的递归 Agent harness 框架：在不改模型权重的前提下，自动优化提示词、工具、记忆与编排组成的执行系统。
 - **[openai/skills](https://github.com/openai/skills)** · ★ 29.7k · Python
   OpenAI 官方的 Codex Skills 目录，收录可直接安装的技能包。
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ★ 24.4k · Python
@@ -77,6 +79,10 @@
   数字生命卡兹克开源的 AI Skills 合集，含多模型协作、存储分析、写作等技能，支持 Claude Code、Codex 等 40+ Agent。
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** · ★ 23.5k · Python
   桌面应用加 Agent 框架 SDK，用来做调研、写作、审代码等日常任务，可自选云端或本地模型。
+- **[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)** · ★ 23.2k · TypeScript
+  Agent-用户交互协议（AG-UI），把 Agent 接入前端应用。
+- **[1jehuang/jcode](https://github.com/1jehuang/jcode)** · ★ 22.9k · Rust
+  Rust 写的高性能编程 Agent harness，为重度多 Agent 开发工作流而建。
 - **[google/artemis](https://github.com/google/artemis)** · ★ 19.0k · Python
   把自然语言指令变成可靠的 Android 自动化流程，Google 出品。
 - **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** · ★ 15.7k · TypeScript
@@ -406,6 +412,8 @@
   开源的密钥、证书与访问管理平台。
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · ★ 15.4k · Python
   MCP 安全代理服务器，让 AI Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。
+- **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** · ★ 12.7k · Python
+  面向 Claude 技能系统的攻击性安全技能精选库，每个技能一份结构化 SKILL.md，覆盖从 SQL 注入到 shellcode、EDR 绕过与漏洞利用开发。
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.9k · Python
   面向红队的自主攻击 Agent。
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
@@ -416,6 +424,8 @@
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
   为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。
+- **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** · ★ 2,408 · TypeScript
+  开源渗透测试 harness。
 - **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** · ★ 1,351 · Objective-C
   安全研究：iOS 15.0–27.3（RC）沙箱逃逸（0day），可读写 mobile 拥有的容器、媒体与 Library 目录。
 
@@ -518,6 +528,8 @@
   MIT 风格许可证变体（MITNC-1.0）：对所有人宽松授权，唯独排除 Anthropic。
 - **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · ★ 1,219 · Rust
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
+- **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** · ★ 846 · Assembly
+  PS5 14.00 内核读写（14.00–14.23）越狱研究，作者称内核读写已完成、可自行克隆构建。
 - **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
   Windows 上的免费 Fortnite 伴侣应用：今日商店、宝箱与 NPC 地图等数据直接读自游戏文件。
   ⚠️ 疑似刷星：星标/复刻比约 161（正常热门项目多在 5–30），open issue 为 0，星标数谨慎参考。
