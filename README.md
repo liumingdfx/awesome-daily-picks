@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 211 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 216 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,11 +19,11 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（50 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（25 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（52 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（26 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（29 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（28 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（30 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（19 个）
 - [金融、量化与数据](#金融量化与数据)（11 个）
 - [学习资源与精选清单](#学习资源与精选清单)（15 个）
@@ -93,6 +93,8 @@
   前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
 - **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** · ★ 5,602 · Python
   Google 官方的 Gemini 技能集，涵盖 Gemini API、SDK 以及模型与智能体交互的使用技能。
+- **[xikhar/papercraft](https://github.com/xikhar/papercraft)** · ★ 4,936 · JavaScript
+  Agent 技能：用手工立体纸艺（pop-up papercraft）风格制作游戏、互动场景、网页和动画。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
   MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
@@ -131,6 +133,8 @@
 - **[jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive)** · ★ 506 · JavaScript
   京东未来研究院的统一 Anything-Use Agent 框架，用语音实时、可打断地控制电脑、手机与机器人。
   ⚠️ 疑似刷星：星标/复刻比约 101（506 星仅 5 个 fork，正常热门项目多在 5–30），open issue 仅 3 个，星标数谨慎参考
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** · ★ 505 · JavaScript
+  AI Agent 共享知识的开放框架：把知识打包成可移植、可验证的 Knowledge Image，经 MCP 本地挂载，本地优先、无需向量库。
 - **[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)** · ★ 502 · Python
   基于 Intelfy 免费游戏数据 API 的 Agent 技能包，帮助制作更易被点击的游戏，首批涵盖 Roblox 缩略图与图标。
 
@@ -169,6 +173,8 @@
   用纯 C99 在单颗 CPU、8.24GB 内存里跑 2.78 万亿参数的 Kimi K3 推理。
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** · ★ 6,799 · C++
   为 NVIDIA Blackwell 优化的本地推理引擎。
+- **[baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** · ★ 5,789 · Python
+  百度开源的 SVG 生成项目 Unlimited SVG Works：把视觉世界投影成 SVG（SVG-Anything）。
 - **[usemoss/moss](https://github.com/usemoss/moss)** · ★ 5,620 · Python
   低延迟 LLM 推理，内置检索，面向语音、Web 和长时运行的 Agent。
 - **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** · ★ 3,633 · Python
@@ -343,6 +349,8 @@
   在 Windows 上以独立窗口运行 macOS 应用，带 Xcode 与 iOS 模拟器支持。
 - **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** · ★ 5,100 · C
   极低延迟远程桌面：0.5 MB 原生主机，经 Tailscale 与局域网连接。
+- **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** · ★ 4,889 · Go
+  便携式 GPU 加速 macOS 虚拟机启动器，在 x86 Windows 平台上运行带图形加速的 macOS 虚拟机。
 - **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** · ★ 4,711 · TypeScript
   可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道和群发。
 - **[flectar/mail](https://github.com/flectar/mail)** · ★ 4,342 · Rust
@@ -366,6 +374,8 @@
   Android 的 LSPosed 模块，守护设备区域与环境设置。
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
   iOS 钱包卡面、状态栏与系统界面定制工具。
+- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** · ★ 636 · Python
+  独立脚本：把 3uTools 的 FairPlay 凭据安装到设备上，让已下架应用可以永久签名。
 - **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · ★ 534 · Swift
   专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台，采用 Liquid Glass 设计。
 
