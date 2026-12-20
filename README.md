@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 225 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 227 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,10 +20,10 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（56 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（26 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（27 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（29 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（30 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（31 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（21 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（16 个）
@@ -206,6 +206,8 @@
 
 - **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** · ★ 524 · Python
   Caramel-2，能在 MacBook 上本地运行的语音模型。
+- **[teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)** · ★ 508 · Python
+  20M 参数的机器人策略模型，单张 RTX 5090 训练 2 小时，在 40 个 LIBERO 任务上达到 96.7% 成功率。
 - **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
   对热帖「I Have Solved JEPA / Platonic INTACT」的非官方复现与实证审计，含基准套件与技术报告（非原作者官方发布）。
 
@@ -386,6 +388,9 @@
   独立脚本：把 3uTools 的 FairPlay 凭据安装到设备上，让已下架应用可以永久签名。
 - **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · ★ 534 · Swift
   专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台，采用 Liquid Glass 设计。
+
+- **[soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS)** · ★ 522 · Swift
+  上游 3uFPSync 的 iOS 移植版，可在 iOS 上永久安装 LocalDevVPN，内置回环，安装时需要 Wi-Fi。
 
 - **[VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · ★ 502 · Rust
   VODKA（Xbox Series 兼容层）的 AMD Radeon 显卡适配版，fork 自 skuza-oss/vodka，早期阶段，已在 RX 7900 XTX 上测试。
