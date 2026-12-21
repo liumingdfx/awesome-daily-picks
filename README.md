@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 240 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 247 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,13 +19,13 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（58 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（61 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（28 个）
 - [AI 应用](#ai-应用)（23 个）
 - [开发工具与效率](#开发工具与效率)（31 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（32 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（22 个）
-- [金融、量化与数据](#金融量化与数据)（12 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（33 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（24 个）
+- [金融、量化与数据](#金融量化与数据)（13 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
 - [其他新兴实验](#其他新兴实验)（13 个）
 - [参与贡献](#参与贡献)
@@ -39,6 +39,8 @@
   作者自用的 Agent 技能集（.agents 目录），给编程 Agent 用的实战技能包。
 - **[obra/superpowers](https://github.com/obra/superpowers)** · ★ 337.3k · Shell
   Agent 技能框架加一套软件开发方法论，给编程 Agent 用的工作流规范。
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** · ★ 326.0k · JavaScript
+  Agent 框架性能优化系统：技能、直觉、记忆与安全，支持 Claude Code、Codex、Opencode、Cursor 等。
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** · ★ 271.7k · Python
   Nous Research 的开源 Agent，主打能随使用不断成长、积累经验。
 - **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ★ 221.7k · TypeScript
@@ -91,6 +93,8 @@
   可自托管的开源 AI 机器人，替代闭源方案，可接任意 Agent、模型和工具。
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** · ★ 12.0k · Python
   Agent 技能：把任意流程、想法或问题设计成文件夹式的工作区架构。
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** · ★ 11.9k · HTML
+  面向设计师与开发者的 Agent 技能包，配合 Codex、Claude、Cursor 等 AI 编程 Agent 构建应用与游戏。
 - **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** · ★ 11.4k · Python
   微软的 Agent 框架实验：只保留一个 bash 工具和约 200 词的提示词。
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** · ★ 10.3k · Python
@@ -101,6 +105,8 @@
   前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
 - **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** · ★ 5,602 · Python
   Google 官方的 Gemini 技能集，涵盖 Gemini API、SDK 以及模型与智能体交互的使用技能。
+- **[scenario-labs/skills](https://github.com/scenario-labs/skills)** · ★ 5,351 · Python
+  让 AI Agent 生成可直接使用的图片、视频、音频与 3D：自动选模型、先估价再消费，经 Scenario MCP 保持角色与品牌一致。
 - **[xikhar/papercraft](https://github.com/xikhar/papercraft)** · ★ 4,936 · JavaScript
   Agent 技能：用手工立体纸艺（pop-up papercraft）风格制作游戏、互动场景、网页和动画。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
@@ -384,6 +390,8 @@
   在 x86-64 Windows 上以窗口应用运行完整 iOS：QEMU 虚拟 iPhone，Vulkan GPU 渲染。
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** · ★ 2,128 · Rust
   快速的 Windows 命令运行器，兼作 MCP 服务器，单文件 exe。
+- **[HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)** · ★ 1,524 · Go
+  Echo Show 5（一、二代）开源固件：Alpine Linux 替代 Android、无 Alexa，可作本地 Home Assistant 语音卫星，支持触屏、设备端唤醒词与 A/B OTA 更新。
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** · ★ 1,436 · Rust
   快速、原生的 Microsoft Teams 聊天客户端。
 - **[emberian/swarmholler](https://github.com/emberian/swarmholler)** · ★ 1,063 · Python
@@ -434,6 +442,10 @@
   面向 Claude 技能系统的攻击性安全技能精选库，每个技能一份结构化 SKILL.md，覆盖从 SQL 注入到 shellcode、EDR 绕过与漏洞利用开发。
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.9k · Python
   面向红队的自主攻击 Agent。
+- **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** · ★ 11.3k · C++
+  面向 AI 训练与推理负载的高性能分布式文件系统。
+- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** · ★ 11.2k · Python
+  NVIDIA 的大模型漏洞扫描器，用于探测 LLM 的安全弱点。
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
   OSINT 工具，按用户名和邮箱在社交网络上搜索账号。
 - **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** · ★ 10.1k · Python
@@ -467,6 +479,8 @@
 
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · ★ 94.2k · TypeScript
   开源实时全球情报仪表盘，覆盖地缘、冲突、航运咽喉、市场与国家风险，带 API 和 MCP 服务器。
+- **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** · ★ 77.8k · Python
+  LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。
 - **[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** · ★ 65.1k · Python
   AI 对冲基金团队：多个 Agent 分工做投资分析。
 - **[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)** · ★ 49.1k · Python
