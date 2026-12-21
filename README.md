@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 227 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 238 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（56 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（27 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（57 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（28 个）
 - [AI 应用](#ai-应用)（23 个）
-- [开发工具与效率](#开发工具与效率)（29 个）
+- [开发工具与效率](#开发工具与效率)（31 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（31 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（21 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（22 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
-- [学习资源与精选清单](#学习资源与精选清单)（16 个）
-- [其他新兴实验](#其他新兴实验)（12 个）
+- [学习资源与精选清单](#学习资源与精选清单)（21 个）
+- [其他新兴实验](#其他新兴实验)（13 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -85,6 +85,8 @@
   Rust 写的高性能编程 Agent harness，为重度多 Agent 开发工作流而建。
 - **[google/artemis](https://github.com/google/artemis)** · ★ 19.0k · Python
   把自然语言指令变成可靠的 Android 自动化流程，Google 出品。
+- **[livekit/agents](https://github.com/livekit/agents)** · ★ 15.9k · Python
+  实时语音 AI Agent 框架：串起语音识别、模型、语音合成与 WebRTC，带电话接入和语义判停。
 - **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** · ★ 15.7k · TypeScript
   可自托管的开源 AI 机器人，替代闭源方案，可接任意 Agent、模型和工具。
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** · ★ 12.0k · Python
@@ -210,6 +212,9 @@
   20M 参数的机器人策略模型，单张 RTX 5090 训练 2 小时，在 40 个 LIBERO 任务上达到 96.7% 成功率。
 - **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
   对热帖「I Have Solved JEPA / Platonic INTACT」的非官方复现与实证审计，含基准套件与技术报告（非原作者官方发布）。
+- **[izulin/thinmatmul](https://github.com/izulin/thinmatmul)** · ★ 501 · Lean
+  薄矩阵乘法论文的配套仓库。
+  ⚠️ 疑似刷星：星标/复刻比约 125（正常热门项目多在 5–30），open issue 仅 1 个，星标数谨慎参考
 
 ## AI 应用
 
@@ -293,6 +298,8 @@
   程序化视频渲染框架，主打速度。
 - **[bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)** · ★ 6,807 · TypeScript
   React 开源玻璃控件：按钮、开关与滑块都是带弹簧物理的 WebGL 折射透镜。
+- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** · ★ 6,447 · Python
+  把任意网站逆向成带类型的 API 客户端，可配合 Claude Code、Codex、Cursor 与 OpenCode 使用。
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** · ★ 6,412 · Rust
   Rust 的 GPU 加速 UI 框架，结合即时与保留两种模式，Zed 编辑器同源。
 - **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** · ★ 5,816 · TypeScript
@@ -307,6 +314,8 @@
   开源 C#/.NET IDE，基于 Avalonia，含 Roslyn 编辑器、调试器、性能分析与 MCP 服务。
 - **[anomalyco/blood](https://github.com/anomalyco/blood)** · ★ 1,560
   安全的系统编程语言：零 unsafe、带类型效应与值语义，自带自举编译器。
+- **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)** · ★ 1,555 · Python
+  NVIDIA 的代码瘦身工具：让你现有的编码 Agent 把仓库重写成更小的版本，并用行为检查兜底。
 - **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** · ★ 1,302 · C++
   630 种动画风格与 15 部长片的 C++ 示例集，可挑风格、拆镜头再改成自己的场景。
 - **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** · ★ 1,247
@@ -437,6 +446,8 @@
 - **[erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub)** · ★ 794 · Python
   把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新、IP 排位、自动换班。
 
+- **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** · ★ 622
+  屏蔽已知的 Anthropic 来源网络。
 - **[joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files)** · ★ 508 · Objective-C
   基于 hotd0g 的 iOS 15–27 文件浏览器。
 - **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · ★ 506 · Java
@@ -501,6 +512,14 @@
   Anthropic 发布的 Lean 4 机器验证数学形式化证明集。
 - **[51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)** · ★ 995 · Python
   量化交易双路径合集：从零学量化，或用 AI 交易 Agent 团队直接上手。
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · ★ 865 · TypeScript
+  Markdown 优先的预训练知识库与轻量图谱：354 份规格、1,450 条边、24 个前沿实验室机队、1,104 个实时核实来源，带 REST/Scalar API 与 MCP。
+- **[getcheap-dev/get-cheap-claude](https://github.com/getcheap-dev/get-cheap-claude)** · ★ 555 · Astro
+  Claude API 中转站测评与分组对比站。
+- **[getcheap-dev/get-cheap-ai](https://github.com/getcheap-dev/get-cheap-ai)** · ★ 549 · Astro
+  AI 中转站推荐与 API 中转站测评排行榜。
+- **[getcheap-dev/get-cheap-gpt](https://github.com/getcheap-dev/get-cheap-gpt)** · ★ 535 · Astro
+  GPT / Codex 中转站测评：七日走势与 API 价格对比。
 - **[lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings)** · ★ 520 · HTML
   AI API 网关与中转服务商排名对比清单，覆盖 OpenAI、Claude、Codex、GPT 等接口的第三方代理。
 - **[flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)** · ★ 518 · JavaScript
@@ -511,6 +530,8 @@
   GPT 代码生成视频技能包：整合 662 个开源 AI 纯代码视频技能与 10 大分类手册，支持反推视频提示词与逆向拆解，适用于 GPT、Claude、Gemini 等模型。
 - **[TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings)** · ★ 507
   全球 AI API 中转站排行榜：收录 84 个中转站，按每百万 Token 价格与综合性价比分档对比。
+- **[KhairallahA/awesome-free-ai](https://github.com/KhairallahA/awesome-free-ai)** · ★ 505 · Python
+  免费 AI 服务精选清单：142 个核实过的免费服务、94 个免费 LLM API 与 110 个 0 美元模型端点。
 - **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)** · ★ 501 · Python
   提示工程与 Agent 软件开发实战指南：从写提示、评测提示，到用规格、项目指令和代码审查引导编程 Agent。
   ⚠️ 疑似刷星：星标/复刻比约 125（正常热门项目多在 5–30），open issue 0 个，星标数谨慎参考
@@ -542,6 +563,8 @@
   在 5 美元的 ESP32-S3 上实现 LTE：不用调制解调器芯片和实体 SIM 卡，把 Wi-Fi 射频变成软件定义 LTE 电话，带 SoftSIM、真实 IP 与 UDP/TCP 套接字。
 - **[lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)** · ★ 530 · JavaScript
   WebGL 2 体积云实验：种子化云形、动画气流与实时光照管线。
+- **[alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon)** · ★ 509 · Python
+  「怪硅」AI 实验集：H.264 解码器里跑神经网络、Linux MMU 页表微调、0 显存 GPU SASS 网络、CRC32 代码复活与 7.4 kbps 零客户端 AI 说话头像等。
 - **[os6/nocamera](https://github.com/os6/nocamera)** · ★ 501 · Swift
   不用摄像头、把物体贴到 MacBook 屏幕上就能读取其颜色的实验工具。
 
