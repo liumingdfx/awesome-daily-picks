@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 256 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 259 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,14 +19,14 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（63 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（64 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
 - [AI 应用](#ai-应用)（24 个）
-- [开发工具与效率](#开发工具与效率)（33 个）
+- [开发工具与效率](#开发工具与效率)（34 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（34 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
-- [学习资源与精选清单](#学习资源与精选清单)（21 个）
+- [学习资源与精选清单](#学习资源与精选清单)（22 个）
 - [其他新兴实验](#其他新兴实验)（14 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
@@ -138,6 +138,8 @@
   以愿望驱动编程的 Agent 原生全栈构建器，面向 Cloudflare Workers、D1、R2、支付与 A7s Analytics，主打生产级产品。
 - **[DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)** · ★ 526 · Swift
   在 iPhone 本机运行的语音 Agent，实时操作手机。
+- **[qybaihe/skyphone](https://github.com/qybaihe/skyphone)** · ★ 526 · Rust
+  单文件 Rust CLI，把安卓手机屏幕经 WebRTC 推给 ChatGPT 的 Skydive 实时 computer-use 引擎，用语音或文字远程操控手机。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[fundotinc/joyride](https://github.com/fundotinc/joyride)** · ★ 512 · Kotlin
@@ -354,6 +356,8 @@
   面向 Agent 的无头 Blender：常驻守护进程加 CLI 与 MCP，用 JavaScript 调用 bpy API，无需 Python。
 - **[Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor)** · ★ 503 · Python
   Google Antigravity（AGY）一键部署套件：精简防截断规约、三阶段巩固 Hook、自动更新冻结与一键无损回滚。
+- **[challmy/Sharkode](https://github.com/challmy/Sharkode)** · ★ 502 · Swift
+  用手机接手电脑上的 Codex 与 Cursor 会话，查看进度、语音回复并远程操作（限个人非商用）。
 
 ## 系统工具与自托管应用
 
@@ -547,6 +551,8 @@
   量化交易双路径合集：从零学量化，或用 AI 交易 Agent 团队直接上手。
 - **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · ★ 865 · TypeScript
   Markdown 优先的预训练知识库与轻量图谱：354 份规格、1,450 条边、24 个前沿实验室机队、1,104 个实时核实来源，带 REST/Scalar API 与 MCP。
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** · ★ 589 · Swift
+  500+ 应用的 2,500+ 条 UI 交互录像与设计指南库，供设计师和 AI Agent 参考适配。
 - **[getcheap-dev/get-cheap-claude](https://github.com/getcheap-dev/get-cheap-claude)** · ★ 555 · Astro
   Claude API 中转站测评与分组对比站。
 - **[getcheap-dev/get-cheap-ai](https://github.com/getcheap-dev/get-cheap-ai)** · ★ 549 · Astro
