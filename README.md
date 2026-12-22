@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 247 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 252 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（61 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（28 个）
-- [AI 应用](#ai-应用)（23 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（62 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
+- [AI 应用](#ai-应用)（24 个）
 - [开发工具与效率](#开发工具与效率)（31 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（33 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（24 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
-- [其他新兴实验](#其他新兴实验)（13 个）
+- [其他新兴实验](#其他新兴实验)（14 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -103,6 +103,8 @@
   OpenAI 官方的插件仓库。
 - **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · ★ 7,520 · JavaScript
   前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
+- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** · ★ 6,360 · Python
+  NVIDIA 开源计算机使用 Agent 与 CLI：在隔离的目标机器上操作桌面、浏览器与终端工作流。
 - **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** · ★ 5,602 · Python
   Google 官方的 Gemini 技能集，涵盖 Gemini API、SDK 以及模型与智能体交互的使用技能。
 - **[scenario-labs/skills](https://github.com/scenario-labs/skills)** · ★ 5,351 · Python
@@ -213,7 +215,8 @@
   通用大脑基础模型，一个模型处理 EEG、MEG、iEEG、fMRI 和 fNIRS 等脑信号。
 - **[weightspacelabs/theta](https://github.com/weightspacelabs/theta)** · ★ 741 · Python
   面向神经网络本身的基础模型。
-
+- **[facebookresearch/DeFormer](https://github.com/facebookresearch/DeFormer)** · ★ 601 · Python
+  Meta 旗下 facebookresearch 的音乐源分离（Music Source Separation）项目。
 - **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** · ★ 524 · Python
   Caramel-2，能在 MacBook 上本地运行的语音模型。
 - **[teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)** · ★ 508 · Python
@@ -275,6 +278,8 @@
   开源 Higgsfield 与 LibTV 替代：200+ 爆款短剧与动态漫模板、一键可复刻工作流，为 20+ 编程 Agent 而建。
 - **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** · ★ 526 · TypeScript
   开源 Higgsfield 与 LibTV 替代品：200 多个爆款短剧与动态漫模板，一键复刻工作流，面向多种编程 Agent。
+- **[Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender)** · ★ 502 · Python
+  用代码在 Blender 里建成 10 秒 8K 曼哈顿电影短片，附完整指南、源码与可生成更多作品的 Claude Code 技能。
 
 ## 开发工具与效率
 
@@ -452,6 +457,8 @@
   免费开源 Python 脚本，代用户向数据经纪商发送退出与删除个人数据的请求。
 - **[weave-os/router](https://github.com/weave-os/router)** · ★ 6,449 · Go
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
+- **[Ikaleio/dubias](https://github.com/Ikaleio/dubias)** · ★ 6,246 · TypeScript
+  模型指纹检测工具，带共享的 Web 与 Bun CLI 参考库，用于辨识模型身份。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
   为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。
 - **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** · ★ 2,408 · TypeScript
@@ -579,6 +586,8 @@
   ⚠️ 疑似刷星：星标/复刻比约 161（正常热门项目多在 5–30），open issue 为 0，星标数谨慎参考。
 - **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** · ★ 617 · C
   在 5 美元的 ESP32-S3 上实现 LTE：不用调制解调器芯片和实体 SIM 卡，把 Wi-Fi 射频变成软件定义 LTE 电话，带 SoftSIM、真实 IP 与 UDP/TCP 套接字。
+- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** · ★ 570 · C
+  ESP32-S31 上的单芯片 LTE 基站：一个微控制器认证测试 SIM，并通过 4G 向手机提供网页服务。
 - **[lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab)** · ★ 530 · JavaScript
   WebGL 2 体积云实验：种子化云形、动画气流与实时光照管线。
 - **[alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon)** · ★ 509 · Python
