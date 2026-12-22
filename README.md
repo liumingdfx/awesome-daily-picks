@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 252 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 253 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（62 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（63 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
 - [AI 应用](#ai-应用)（24 个）
 - [开发工具与效率](#开发工具与效率)（31 个）
@@ -146,6 +146,8 @@
   OpenAI Skydive 的开源跨平台替代：用语音或文字操控并标注桌面，本地 ASR、OCR，点击前需确认。
 - **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** · ★ 510 · PowerShell
   按 OpenAI 工程师推荐的方式配置 GPT-6.3 Astra，附完整 AGENTS.md，一键安装解锁其全部能力。
+- **[MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)** · ★ 508 · Python
+  探索开源全双工 Agent 的项目，面向实时电脑操作与交互。
 - **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** · ★ 507 · Go
   OpenAI Skydive 的开源替代：语音优先、本地优先的电脑操作 harness，为 Claude Code、Codex 等编程 Agent 提供语音交互。
 - **[jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive)** · ★ 506 · JavaScript
