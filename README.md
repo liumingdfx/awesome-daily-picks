@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 253 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 255 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -22,8 +22,8 @@
 - [AI Agent 与智能体](#ai-agent-与智能体)（63 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
 - [AI 应用](#ai-应用)（24 个）
-- [开发工具与效率](#开发工具与效率)（31 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（33 个）
+- [开发工具与效率](#开发工具与效率)（32 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（34 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
@@ -344,6 +344,8 @@
   Rust 应用的免费开源应用商店与包管理器，带供 AI Agent 用的 MCP 服务器、REST API 和开放注册表。
 - **[facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss)** · ★ 535 · Objective-C++
   Meta 的 macOS 设计与原型工具 Origami Studio 开源版，把界面想法做成可交互体验。
+- **[openai/jillclimb](https://github.com/openai/jillclimb)** · ★ 524 · Rust
+  实验性 JavaScript 引擎：100% safe Rust 编写、零外部依赖，支持带版本的状态快照。
 - **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
   把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
@@ -422,6 +424,8 @@
   VODKA（Xbox Series 兼容层）的 AMD Radeon 显卡适配版，fork 自 skuza-oss/vodka，早期阶段，已在 RX 7900 XTX 上测试。
 - **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)** · ★ 502 · Shell
   番茄小说下载器与免费在线阅读器，单文件 CLI，同时提供 AI Agent Skill。
+- **[shellus/phonelink](https://github.com/shellus/phonelink)** · ★ 502 · Java
+  用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM，基于 WebRTC 自托管。
 - **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** · ★ 501 · C++
   在 OPPO Pad Mini 上原生运行 macOS，带 iPadOS 级触控体验、启动镜像与双系统引导指南。
 
