@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 268 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 269 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（68 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（69 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
 - [AI 应用](#ai-应用)（25 个）
 - [开发工具与效率](#开发工具与效率)（38 个）
@@ -134,6 +134,9 @@
   Agent 技能：手机拍摄一处空间后在 Blender 里按真实尺寸还原，先测量、猜测部分明确标注。
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · ★ 567 · Rust
   仅 16 MB 的 Rust 桌面 Agent，OpenAI Skydive 的开源替代，支持 Linux/Windows/macOS，可接 DeepSeek、Gemini Live、Ollama 等模型并提供 stdio MCP。
+- **[loperdev/wingsuit](https://github.com/loperdev/wingsuit)** · ★ 560 · Swift
+  开源的 Mac 语音控制与 AI Agent：对 Mac 说话就能让它干活，支持 Claude、OpenAI、OpenRouter 与本地模型，是 OpenAI Skydive 的替代方案。
+  ⚠️ 疑似刷星：星标/复刻比约 280（正常热门项目多在 5–30），open issue 仅 0 个，星标数谨慎参考
 - **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** · ★ 555 · Go
   约 30 MB 的 Go 桌面 Agent，OpenAI Skydive 的开源替代，支持 macOS、Windows 与 Linux，实时语音、屏幕标注、默认只读，可自带模型密钥并提供 MCP。
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ★ 537 · Python
