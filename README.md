@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 259 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 268 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,10 +19,10 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（64 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（68 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
-- [AI 应用](#ai-应用)（24 个）
-- [开发工具与效率](#开发工具与效率)（34 个）
+- [AI 应用](#ai-应用)（25 个）
+- [开发工具与效率](#开发工具与效率)（38 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（34 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
@@ -49,6 +49,10 @@
   让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。
 - **[stablyai/orca](https://github.com/stablyai/orca)** · ★ 179.8k · TypeScript
   用自己的订阅（Claude Code、Codex 等）跑一支 Agent 舰队，支持桌面、手机和远程运行。
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · ★ 166.7k · Python
+  给 AI 编程助手用的 UI/UX 设计智能技能，覆盖多平台专业界面设计。
+- **[earendil-works/pi](https://github.com/earendil-works/pi)** · ★ 128.3k · TypeScript
+  AI Agent 工具包：统一 LLM API、Agent 循环、TUI 与编程 Agent CLI。
 - **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** · ★ 120.1k · Python
   给 Agent 一双看互联网的眼睛：一个 CLI 读搜 Twitter、Reddit、YouTube、B 站、小红书等平台。
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · ★ 99.3k · TypeScript
@@ -75,6 +79,8 @@
   Google Research 的递归 Agent harness 框架：在不改模型权重的前提下，自动优化提示词、工具、记忆与编排组成的执行系统。
 - **[openai/skills](https://github.com/openai/skills)** · ★ 29.7k · Python
   OpenAI 官方的 Codex Skills 目录，收录可直接安装的技能包。
+- **[google/skills](https://github.com/google/skills)** · ★ 26.5k · Python
+  Google 官方的 Agent Skills，面向 Google 产品与技术。
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ★ 24.4k · Python
   在聊天里干活的 AI Agent 平台，支持 Discord、Slack、Telegram、企业微信等机器人接入。
 - **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** · ★ 24.0k · Python
@@ -140,6 +146,8 @@
   在 iPhone 本机运行的语音 Agent，实时操作手机。
 - **[qybaihe/skyphone](https://github.com/qybaihe/skyphone)** · ★ 526 · Rust
   单文件 Rust CLI，把安卓手机屏幕经 WebRTC 推给 ChatGPT 的 Skydive 实时 computer-use 引擎，用语音或文字远程操控手机。
+- **[JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)** · ★ 523 · Python
+  ARTEX 升级套件：技能、自定义工具、MCP 预设、加固规则与跨平台安装器。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[fundotinc/joyride](https://github.com/fundotinc/joyride)** · ★ 512 · Kotlin
@@ -239,6 +247,8 @@
   开源全本地 ElevenLabs 替代品：语音克隆、声音设计、视频配音、听写转录与有声书制作，支持 646 种语言。
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · ★ 102.8k · TypeScript
   HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，也能配合 Claude Code、Codex 剪辑和复刻视频。
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** · ★ 100.3k · Python
+  一张图片即可实时换脸、一键生成视频 deepfake 的工具。
 - **[commaai/openpilot](https://github.com/commaai/openpilot)** · ★ 64.9k · Python
   comma.ai 的机器人操作系统，目前可为 300 多款受支持车型升级驾驶辅助系统。
 - **[bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** · ★ 64.6k · Python
@@ -289,10 +299,16 @@
 
 编辑器组件、CLI、图表与构建工具，帮开发者提效的东西。
 
+- **[twbs/bootstrap](https://github.com/twbs/bootstrap)** · ★ 175.2k · JavaScript
+  最流行的 HTML、CSS 与 JavaScript 前端框架，面向响应式、移动优先的 Web 项目。
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** · ★ 109.7k · JavaScript
   把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。
+- **[vitejs/vite](https://github.com/vitejs/vite)** · ★ 84.7k · TypeScript
+  新一代前端构建工具，主打极快的开发服务器与构建速度。
 - **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ★ 63.6k · TypeScript
   Chrome DevTools 的 MCP 服务器，让编程 Agent 能调试浏览器。
+- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · ★ 59.8k · Go
+  阿里巴巴开源的代码审查工具：确定性流水线加 LLM Agent，精确到行级评论，内置多语言规则集。
 - **[php/php-src](https://github.com/php/php-src)** · ★ 41.9k · C
   PHP 解释器官方源码。
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** · ★ 40.5k · Go
@@ -313,6 +329,8 @@
   用 Rust 重写的 Visual Studio Code。
 - **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** · ★ 7,482 · Rust
   找出命令慢在哪 5%，在副本里尝试优化并用数据证明省了多少时间。
+- **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** · ★ 7,225 · HTML
+  UI 动效库与技能：43+ 精心打磨的过渡动画，可配合工作流使用。
 - **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** · ★ 7,037 · Rust
   程序化视频渲染框架，主打速度。
 - **[bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)** · ★ 6,807 · TypeScript
