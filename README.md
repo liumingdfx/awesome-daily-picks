@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 269 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 272 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,9 +20,9 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（69 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（29 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（30 个）
 - [AI 应用](#ai-应用)（25 个）
-- [开发工具与效率](#开发工具与效率)（38 个）
+- [开发工具与效率](#开发工具与效率)（40 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（34 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
@@ -238,6 +238,9 @@
   20M 参数的机器人策略模型，单张 RTX 5090 训练 2 小时，在 40 个 LIBERO 任务上达到 96.7% 成功率。
 - **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
   对热帖「I Have Solved JEPA / Platonic INTACT」的非官方复现与实证审计，含基准套件与技术报告（非原作者官方发布）。
+- **[Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B)** · ★ 502 · Python
+  面向物理世界理解与长程具身行动的多模态基础模型（4B）。
+  ⚠️ 疑似刷星：星标/复刻比约 502（正常热门项目多在 5–30），open issue 仅 0 个，星标数谨慎参考
 - **[izulin/thinmatmul](https://github.com/izulin/thinmatmul)** · ★ 501 · Lean
   薄矩阵乘法论文的配套仓库。
   ⚠️ 疑似刷星：星标/复刻比约 125（正常热门项目多在 5–30），open issue 仅 1 个，星标数谨慎参考
@@ -348,6 +351,10 @@
   用 Lean 4 对 Rust 程序做形式化验证，Google 出品。
 - **[openai/mcpfs](https://github.com/openai/mcpfs)** · ★ 3,906 · Rust
   OpenAI 的 MCP 文件系统工具。
+- **[stencil-hq/tern](https://github.com/stencil-hq/tern)** · ★ 2,865 · Rust
+  把工作区接进终端的终端工具，Stencil Labs 出品。
+- **[cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)** · ★ 2,401 · TypeScript
+  Spanner Code Graph：为编程 Agent 提供企业级代码库上下文。
 - **[anomalyco/tear](https://github.com/anomalyco/tear)** · ★ 1,745 · TypeScript
   确定性仿真与基于模型的测试工具，用来验证代码行为。
 - **[Zaneris/passenger](https://github.com/Zaneris/passenger)** · ★ 1,668 · C#
