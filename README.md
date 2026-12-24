@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 279 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 281 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,9 +19,9 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（74 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（75 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（32 个）
-- [AI 应用](#ai-应用)（26 个）
+- [AI 应用](#ai-应用)（27 个）
 - [开发工具与效率](#开发工具与效率)（36 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（38 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（24 个）
@@ -136,6 +136,8 @@
   供 Claude Code、Codex 等 Agent 操作的科研论文图表绘制工具，自动生成论文图与表格。
 - **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)** · ★ 589 · Python
   Agent 技能：手机拍摄一处空间后在 Blender 里按真实尺寸还原，先测量、猜测部分明确标注。
+- **[ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert)** · ★ 573 · Python
+  Claude Code 技能：帮产品做付费墙与定价决策，算清上线、暂缓或回滚背后的账。
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · ★ 567 · Rust
   仅 16 MB 的 Rust 桌面 Agent，OpenAI Skydive 的开源替代，支持 Linux/Windows/macOS，可接 DeepSeek、Gemini Live、Ollama 等模型并提供 stdio MCP。
 - **[starixs/StarDive](https://github.com/starixs/StarDive)** · ★ 564 · Python
@@ -272,6 +274,8 @@
   一张图片即可实时换脸、一键生成视频 deepfake 的工具。
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** · ★ 24.1k · Python
   开源 AI 视频剪辑桌面工具，把长视频自动剪成带字幕封面的短视频。
+- **[Thysrael/Horizon](https://github.com/Thysrael/Horizon)** · ★ 16.6k · Python
+  AI 新闻雷达：聚合多源信息，用 AI 生成中英文每日简报，可接飞书机器人与 MCP。
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** · ★ 11.0k · Python
   开源客户开发平台，跑在自己的 Claude/ChatGPT 套餐上，找公司和决策人、验证邮箱。
 - **[wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)** · ★ 10.4k · TypeScript
