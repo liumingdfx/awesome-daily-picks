@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 267 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 270 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -21,9 +21,9 @@
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（72 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（31 个）
-- [AI 应用](#ai-应用)（24 个）
-- [开发工具与效率](#开发工具与效率)（35 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（35 个）
+- [AI 应用](#ai-应用)（25 个）
+- [开发工具与效率](#开发工具与效率)（36 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（36 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（22 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
@@ -305,6 +305,8 @@
   开源 Higgsfield 与 LibTV 替代：200+ 爆款短剧与动态漫模板、一键可复刻工作流，为 20+ 编程 Agent 而建。
 - **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** · ★ 526 · TypeScript
   开源 Higgsfield 与 LibTV 替代品：200 多个爆款短剧与动态漫模板，一键复刻工作流，面向多种编程 Agent。
+- **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** · ★ 510 · Shell
+  AI 动效与 3D 工作室工具包，把 38 个开源视频、3D、CAD、语音与音频工具接给编程 Agent 使用。
 - **[Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender)** · ★ 502 · Python
   用代码在 Blender 里建成 10 秒 8K 曼哈顿电影短片，附完整指南、源码与可生成更多作品的 Claude Code 技能。
 
@@ -377,6 +379,8 @@
   实验性 JavaScript 引擎：100% safe Rust 编写、零外部依赖，支持带版本的状态快照。
 - **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
   把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
+- **[taehnkim/webxtract](https://github.com/taehnkim/webxtract)** · ★ 519 · JavaScript
+  从原始 HTML 提取文章元数据、正文与 Markdown 的零运行时依赖 JS 库，Node 与浏览器包均小于 100 KB（gzip）。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
   面向 Agent 的无头 Blender：常驻守护进程加 CLI 与 MCP，用 JavaScript 调用 bpy API，无需 Python。
 - **[Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor)** · ★ 503 · Python
@@ -439,6 +443,8 @@
   Android 的 LSPosed 模块，守护设备区域与环境设置。
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · ★ 715 · Swift
   iOS 钱包卡面、状态栏与系统界面定制工具。
+- **[Cosmo/pectin](https://github.com/Cosmo/pectin)** · ★ 709 · C
+  在树莓派 5 / CM5 / Pi 500+ 上直接运行 macOS，带硬件加速 Metal 图形与原生硬件集成。
 - **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** · ★ 636 · Python
   独立脚本：把 3uTools 的 FairPlay 凭据安装到设备上，让已下架应用可以永久签名。
 - **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · ★ 534 · Swift
