@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 271 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 273 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -20,14 +20,14 @@
 ## 目录
 
 - [AI Agent 与智能体](#ai-agent-与智能体)（72 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（31 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（32 个）
 - [AI 应用](#ai-应用)（26 个）
 - [开发工具与效率](#开发工具与效率)（36 个）
 - [系统工具与自托管应用](#系统工具与自托管应用)（36 个）
 - [基础设施、安全与运维](#基础设施安全与运维)（22 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
-- [其他新兴实验](#其他新兴实验)（15 个）
+- [其他新兴实验](#其他新兴实验)（16 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -243,6 +243,8 @@
   ⚠️ 疑似刷星：星标/复刻比约 106（正常热门项目多在 5–30），open issue 仅 0 个，星标数谨慎参考
 - **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** · ★ 524 · Python
   Caramel-2，能在 MacBook 上本地运行的语音模型。
+- **[erfanzar/inferrax](https://github.com/erfanzar/inferrax)** · ★ 517 · Rust
+  面向 Apple Silicon 的 Rust + Metal 4.1 LLM 推理与服务引擎，可在约 23 GiB 内存中运行 95B MoE 模型。
 - **[teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)** · ★ 508 · Python
   20M 参数的机器人策略模型，单张 RTX 5090 训练 2 小时，在 40 个 LIBERO 任务上达到 96.7% 成功率。
 - **[vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)** · ★ 503 · Python
@@ -633,6 +635,8 @@
   WebGL 2 体积云实验：种子化云形、动画气流与实时光照管线。
 - **[alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon)** · ★ 509 · Python
   「怪硅」AI 实验集：H.264 解码器里跑神经网络、Linux MMU 页表微调、0 显存 GPU SASS 网络、CRC32 代码复活与 7.4 kbps 零客户端 AI 说话头像等。
+- **[BreadJS/elnino](https://github.com/BreadJS/elnino)** · ★ 504 · JavaScript
+  PS5 14.00–14.23 固件的 WebKit 越狱链（开发中）。
 - **[os6/nocamera](https://github.com/os6/nocamera)** · ★ 501 · Swift
   不用摄像头、把物体贴到 MacBook 屏幕上就能读取其颜色的实验工具。
 
