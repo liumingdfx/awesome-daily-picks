@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 273 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 278 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,12 +19,12 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（72 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（74 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（32 个）
 - [AI 应用](#ai-应用)（26 个）
 - [开发工具与效率](#开发工具与效率)（36 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（36 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（22 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（37 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（24 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
 - [其他新兴实验](#其他新兴实验)（16 个）
@@ -47,6 +47,8 @@
   给 Agent 用的网页知识基础设施，把网页内容抓取成可供大模型使用的结构化数据。
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ★ 212.0k · JavaScript
   让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。
+- **[anthropics/skills](https://github.com/anthropics/skills)** · ★ 211.5k · Python
+  Anthropic 官方的 Agent Skills 公开仓库，收录可直接使用的技能包。
 - **[stablyai/orca](https://github.com/stablyai/orca)** · ★ 179.8k · TypeScript
   用自己的订阅（Claude Code、Codex 等）跑一支 Agent 舰队，支持桌面、手机和远程运行。
 - **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · ★ 166.7k · Python
@@ -105,6 +107,8 @@
   微软的 Agent 框架实验：只保留一个 bash 工具和约 200 词的提示词。
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** · ★ 10.3k · Python
   可完全离线运行的 Python Agent 框架，面向注重隐私的团队和个人电脑。
+- **[google-gemini/demolab](https://github.com/google-gemini/demolab)** · ★ 8,901 · JavaScript
+  Google Gemini 官方的演示实验室：构建与复现 Gemini 模型演示所用的技能、提示词和脚本。
 - **[openai/plugins](https://github.com/openai/plugins)** · ★ 8,878 · JavaScript
   OpenAI 官方的插件仓库。
 - **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · ★ 7,520 · JavaScript
@@ -463,6 +467,8 @@
   Rust 编写的轻量 Windows 10/11 浏览器，约 1 MB，带 12 套主题、加密 DNS、广告拦截与自关闭隐私标签页。
 - **[Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent)** · ★ 508 · Rust
   面向 Windows 与 macOS 的快速 BitTorrent 客户端，兼容 qBittorrent 用户熟悉的操作与 Web API，Rust 引擎加原生 GPU 窗口，还可只经 VPN 做种并带 kill switch。
+- **[kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay)** · ★ 507 · Rust
+  免费 Windows 应用：给宝马 iDrive 车机（CIC、NBT、NBT EVO、EntryNav2 等）安装 Apple CarPlay 与 Android Auto，并为 iDrive 7/8 提供 SSH 解锁与额外应用。
 - **[VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · ★ 502 · Rust
   VODKA（Xbox Series 兼容层）的 AMD Radeon 显卡适配版，fork 自 skuza-oss/vodka，早期阶段，已在 RX 7900 XTX 上测试。
 - **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)** · ★ 502 · Shell
@@ -498,6 +504,10 @@
   OSINT 工具，按用户名和邮箱在社交网络上搜索账号。
 - **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** · ★ 10.1k · Python
   免费开源 Python 脚本，代用户向数据经纪商发送退出与删除个人数据的请求。
+- **[pydantic/monty](https://github.com/pydantic/monty)** · ★ 9,730 · Rust
+  Pydantic 出品的安全 Python 沙箱，用 Rust 编写，专为运行 AI 生成的代码而设计。
+- **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** · ★ 8,082 · TypeScript
+  Anthropic 的轻量沙箱工具：在操作系统层限制任意进程的文件系统与网络访问，无需容器。
 - **[weave-os/router](https://github.com/weave-os/router)** · ★ 6,449 · Go
   面向 Agent 系统的模型路由器，按请求把提示词分发到合适的模型。
 - **[Ikaleio/dubias](https://github.com/Ikaleio/dubias)** · ★ 6,246 · TypeScript
