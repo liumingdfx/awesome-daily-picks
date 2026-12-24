@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 274 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 299 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（70 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（30 个）
-- [AI 应用](#ai-应用)（25 个）
-- [开发工具与效率](#开发工具与效率)（40 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（35 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（25 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（73 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（34 个）
+- [AI 应用](#ai-应用)（26 个）
+- [开发工具与效率](#开发工具与效率)（49 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（39 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（28 个）
 - [金融、量化与数据](#金融量化与数据)（13 个）
 - [学习资源与精选清单](#学习资源与精选清单)（22 个）
-- [其他新兴实验](#其他新兴实验)（14 个）
+- [其他新兴实验](#其他新兴实验)（15 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -45,6 +45,8 @@
   Nous Research 的开源 Agent，主打能随使用不断成长、积累经验。
 - **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ★ 221.7k · TypeScript
   给 Agent 用的网页知识基础设施，把网页内容抓取成可供大模型使用的结构化数据。
+- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ★ 215.2k · TypeScript
+  fair-code 工作流自动化平台，原生集成 AI 能力，可视化搭建加自定义代码，可自托管或云端使用，400+ 集成。
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ★ 212.0k · JavaScript
   让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。
 - **[stablyai/orca](https://github.com/stablyai/orca)** · ★ 179.8k · TypeScript
@@ -134,6 +136,8 @@
   Agent 技能：手机拍摄一处空间后在 Blender 里按真实尺寸还原，先测量、猜测部分明确标注。
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · ★ 567 · Rust
   仅 16 MB 的 Rust 桌面 Agent，OpenAI Skydive 的开源替代，支持 Linux/Windows/macOS，可接 DeepSeek、Gemini Live、Ollama 等模型并提供 stdio MCP。
+- **[starixs/StarDive](https://github.com/starixs/StarDive)** · ★ 564 · Python
+  用中文语音控制 Mac 和 Windows，基于字节 Seed 与阿里通义千问优化语音识别、屏幕理解与桌面操作。
 - **[loperdev/wingsuit](https://github.com/loperdev/wingsuit)** · ★ 560 · Swift
   开源的 Mac 语音控制与 AI Agent：对 Mac 说话就能让它干活，支持 Claude、OpenAI、OpenRouter 与本地模型，是 OpenAI Skydive 的替代方案。
   ⚠️ 疑似刷星：星标/复刻比约 280（正常热门项目多在 5–30），open issue 仅 0 个，星标数谨慎参考
@@ -153,6 +157,8 @@
   单文件 Rust CLI，把安卓手机屏幕经 WebRTC 推给 ChatGPT 的 Skydive 实时 computer-use 引擎，用语音或文字远程操控手机。
 - **[JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)** · ★ 523 · Python
   ARTEX 升级套件：技能、自定义工具、MCP 预设、加固规则与跨平台安装器。
+- **[thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)** · ★ 515 · Python
+  一条链接即可把 LLM 连接到你控制的任意东西，无需插件、SDK 或厂商批准的上下文协议（PCP）。
 - **[future-agi/omega](https://github.com/future-agi/omega)** · ★ 512 · TypeScript
   面向长时运行、能自我改进的自主 AI Agent 与 Agent 团队的开源框架（Apache-2.0）。
 - **[fundotinc/joyride](https://github.com/fundotinc/joyride)** · ★ 512 · Kotlin
@@ -184,6 +190,8 @@
 
 本地推理引擎、模型训练与微调工具，以及模型本身。
 
+- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** · ★ 99.4k · Python
+  高吞吐、低显存占用的 LLM 推理与服务引擎。
 - **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · ★ 83.9k · Python
   本地运行和训练大模型与扩散模型的 UI，支持 GGUF、MLX 等多种格式与模型。
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** · ★ 77.4k · Python
@@ -196,6 +204,10 @@
   一条命令查清你的硬件能跑哪些模型，覆盖数百个模型与服务商。
 - **[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)** · ★ 33.6k · Python
   百度开源 OCR：一次解析超长文档，主打长程文档理解。
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** · ★ 29.6k · Python
+  面向 Agent、LLM 与 ML 模型的开源 AI 工程平台，用于调试、评估、监控和优化生产级 AI 应用。
+- **[dmlc/xgboost](https://github.com/dmlc/xgboost)** · ★ 29.2k · C++
+  可扩展的分布式梯度提升库，支持 Python、R、Java、Scala、C 等，可运行于单机及 Hadoop、Spark、Dask、Flink。
 - **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.7k · Python
   Apple Silicon 上的 LLM 推理服务器，带连续批处理和 SSD 缓存，菜单栏管理。
 - **[antirez/ds4](https://github.com/antirez/ds4)** · ★ 24.7k · C
@@ -234,6 +246,9 @@
   面向神经网络本身的基础模型。
 - **[facebookresearch/DeFormer](https://github.com/facebookresearch/DeFormer)** · ★ 601 · Python
   Meta 旗下 facebookresearch 的音乐源分离（Music Source Separation）项目。
+- **[houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning)** · ★ 532 · Python
+  让 VLA 策略边思考边行动的异步连续时间滚动去噪方法，面向反应式机器人控制。
+  ⚠️ 疑似刷星：星标/复刻比约 106（正常热门项目多在 5–30），open issue 仅 0 个，星标数谨慎参考
 - **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** · ★ 524 · Python
   Caramel-2，能在 MacBook 上本地运行的语音模型。
 - **[teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)** · ★ 508 · Python
@@ -279,6 +294,8 @@
   面向 Unity/Unreal 的游戏开发 Agent 工具集，支持多种编程 Agent。
 - **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** · ★ 6,258 · Python
   在自己电脑或手机上跑无审查 AI：自动检测设备、选模型并装进 Ollama。
+- **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** · ★ 5,856 · HTML
+  用纯 Three.js 与 Canvas 代码复刻 100+ 热门 YouTube 3D 与动画频道（如 Vox、Kurzgesagt、3Blue1Brown）的视觉风格。
 - **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** · ★ 3,250 · TypeScript
   用代码生成电影感发布影片与动态设计，由你的编程 Agent 执导。
 - **[Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)** · ★ 3,178 · TypeScript
@@ -309,8 +326,18 @@
 
 - **[twbs/bootstrap](https://github.com/twbs/bootstrap)** · ★ 175.2k · JavaScript
   最流行的 HTML、CSS 与 JavaScript 前端框架，面向响应式、移动优先的 Web 项目。
+- **[golang/go](https://github.com/golang/go)** · ★ 138.4k · Go
+  Go 编程语言。
+- **[electron/electron](https://github.com/electron/electron)** · ★ 124.5k · C++
+  用 JavaScript、HTML 和 CSS 构建跨平台桌面应用。
+- **[mrdoob/three.js](https://github.com/mrdoob/three.js)** · ★ 122.3k · JavaScript
+  JavaScript 3D 图形库。
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** · ★ 109.7k · JavaScript
   把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。
+- **[gohugoio/hugo](https://github.com/gohugoio/hugo)** · ★ 90.9k · Go
+  号称全球最快的网站构建框架。
+- **[sveltejs/svelte](https://github.com/sveltejs/svelte)** · ★ 90.2k · JavaScript
+  主打简单易用的 Web 开发框架。
 - **[vitejs/vite](https://github.com/vitejs/vite)** · ★ 84.7k · TypeScript
   新一代前端构建工具，主打极快的开发服务器与构建速度。
 - **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ★ 63.6k · TypeScript
@@ -321,8 +348,16 @@
   PHP 解释器官方源码。
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** · ★ 40.5k · Go
   受 Express 启发的 Go Web 框架。
+- **[evanw/esbuild](https://github.com/evanw/esbuild)** · ★ 40.3k · Go
+  极快的 Web 打包工具。
+- **[solidjs/solid](https://github.com/solidjs/solid)** · ★ 37.2k · TypeScript
+  声明式、高效且灵活的 JavaScript 用户界面库。
 - **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · ★ 33.3k · JavaScript
   把任意网站变成 CLI，并为 AI Agent 自动化已登录的 Chrome。
+- **[pydantic/pydantic](https://github.com/pydantic/pydantic)** · ★ 30.2k · Python
+  基于 Python 类型提示的数据校验库。
+- **[eslint/eslint](https://github.com/eslint/eslint)** · ★ 27.8k · JavaScript
+  查找并修复 JavaScript 代码问题的代码检查工具。
 - **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ★ 23.5k · Rust
   1.2MB 纯 Rust 的 3D 建模引擎，为 AI Agent 设计的无头 Blender 替代品。
 - **[thesysdev/openui](https://github.com/thesysdev/openui)** · ★ 23.4k · TypeScript
@@ -397,6 +432,8 @@
   在电脑上显示并控制安卓设备，低延迟投屏与录屏的经典工具。
 - **[immich-app/immich](https://github.com/immich-app/immich)** · ★ 121.9k · TypeScript
   高性能自托管照片与视频管理方案，可替代云相册。
+- **[appwrite/appwrite](https://github.com/appwrite/appwrite)** · ★ 59.2k · TypeScript
+  面向 Agent 与开发者的开源云后端，包含 Auth、数据库、存储、函数、消息、托管与实时能力。
 - **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** · ★ 42.5k · C++
   跨平台 BitTorrent 下载客户端，无广告、功能完整。
 - **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · ★ 18.1k · Rust
@@ -419,6 +456,8 @@
   高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器。
 - **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** · ★ 7,320 · C++
   在 Windows 上以独立窗口运行 macOS 应用，带 Xcode 与 iOS 模拟器支持。
+- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** · ★ 5,745 · Swift
+  iOS 配件级位置模拟工具（iAP2 / MFi-v3 / NMEA）；作者已停止维护，在 iOS 27.4 beta 上已失效。
 - **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** · ★ 5,100 · C
   极低延迟远程桌面：0.5 MB 原生主机，经 Tailscale 与局域网连接。
 - **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** · ★ 4,889 · Go
@@ -453,9 +492,13 @@
 - **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · ★ 534 · Swift
   专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台，采用 Liquid Glass 设计。
 
+- **[Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar)** · ★ 528 · Rust
+  用 Rust 与 Tauri v2 编写的快速、内存安全、多线程桌面压缩包管理器。
 - **[soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS)** · ★ 522 · Swift
   上游 3uFPSync 的 iOS 移植版，可在 iOS 上永久安装 LocalDevVPN，内置回环，安装时需要 Wi-Fi。
 
+- **[madriztra/Madify](https://github.com/madriztra/Madify)** · ★ 516
+  Rust 编写的轻量 Windows 10/11 浏览器，约 1 MB，带 12 套主题、加密 DNS、广告拦截与自关闭隐私标签页。
 - **[Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent)** · ★ 508 · Rust
   面向 Windows 与 macOS 的快速 BitTorrent 客户端，兼容 qBittorrent 用户熟悉的操作与 Web API，Rust 引擎加原生 GPU 窗口，还可只经 VPN 做种并带 kill switch。
 - **[VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · ★ 502 · Rust
@@ -481,10 +524,16 @@
   AI 自主渗透测试系统，可自托管、不绑模型，发现带证据。
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** · ★ 40.3k · Go
   扫描容器、Kubernetes、代码仓库与云环境中的漏洞、误配置、密钥与 SBOM。
+- **[keycloak/keycloak](https://github.com/keycloak/keycloak)** · ★ 38.6k · Java
+  面向现代应用与服务的开源身份与访问管理。
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · ★ 38.1k · Python
   Claude Code 漏洞挖掘与红队技能包，含 85 个技能和大量已披露报告模式。
+- **[apache/kafka](https://github.com/apache/kafka)** · ★ 34.5k · Java
+  分布式事件流平台。
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** · ★ 34.0k · TypeScript
   开源的密钥、证书与访问管理平台。
+- **[mongodb/mongo](https://github.com/mongodb/mongo)** · ★ 28.8k · C++
+  MongoDB 数据库。
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · ★ 15.4k · Python
   MCP 安全代理服务器，让 AI Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。
 - **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** · ★ 12.7k · Python
@@ -611,6 +660,8 @@
 
 还不好归类、但值得看一眼的新实验。
 
+- **[ruvnet/RuView](https://github.com/ruvnet/RuView)** · ★ 110.1k · Rust
+  把普通 WiFi 信号变成实时空间智能、生命体征监测与存在检测，全程不需要任何视频画面。
 - **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** · ★ 12.3k · Rust
   用 Rust 重写 Minecraft 26.3 的实验性项目。
 - **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** 📦 · ★ 9,210 · JavaScript
