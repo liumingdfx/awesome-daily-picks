@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 299 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 267 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,14 +19,14 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（73 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（34 个）
-- [AI 应用](#ai-应用)（26 个）
-- [开发工具与效率](#开发工具与效率)（49 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（39 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（28 个）
-- [金融、量化与数据](#金融量化与数据)（13 个）
-- [学习资源与精选清单](#学习资源与精选清单)（22 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（72 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（31 个）
+- [AI 应用](#ai-应用)（24 个）
+- [开发工具与效率](#开发工具与效率)（35 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（35 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（22 个）
+- [金融、量化与数据](#金融量化与数据)（12 个）
+- [学习资源与精选清单](#学习资源与精选清单)（21 个）
 - [其他新兴实验](#其他新兴实验)（15 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
@@ -45,8 +45,6 @@
   Nous Research 的开源 Agent，主打能随使用不断成长、积累经验。
 - **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ★ 221.7k · TypeScript
   给 Agent 用的网页知识基础设施，把网页内容抓取成可供大模型使用的结构化数据。
-- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ★ 215.2k · TypeScript
-  fair-code 工作流自动化平台，原生集成 AI 能力，可视化搭建加自定义代码，可自托管或云端使用，400+ 集成。
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ★ 212.0k · JavaScript
   让 AI Agent 像最懒的资深工程师那样思考：能不写的代码就不写。
 - **[stablyai/orca](https://github.com/stablyai/orca)** · ★ 179.8k · TypeScript
@@ -190,8 +188,6 @@
 
 本地推理引擎、模型训练与微调工具，以及模型本身。
 
-- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** · ★ 99.4k · Python
-  高吞吐、低显存占用的 LLM 推理与服务引擎。
 - **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · ★ 83.9k · Python
   本地运行和训练大模型与扩散模型的 UI，支持 GGUF、MLX 等多种格式与模型。
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** · ★ 77.4k · Python
@@ -204,10 +200,6 @@
   一条命令查清你的硬件能跑哪些模型，覆盖数百个模型与服务商。
 - **[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)** · ★ 33.6k · Python
   百度开源 OCR：一次解析超长文档，主打长程文档理解。
-- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** · ★ 29.6k · Python
-  面向 Agent、LLM 与 ML 模型的开源 AI 工程平台，用于调试、评估、监控和优化生产级 AI 应用。
-- **[dmlc/xgboost](https://github.com/dmlc/xgboost)** · ★ 29.2k · C++
-  可扩展的分布式梯度提升库，支持 Python、R、Java、Scala、C 等，可运行于单机及 Hadoop、Spark、Dask、Flink。
 - **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.7k · Python
   Apple Silicon 上的 LLM 推理服务器，带连续批处理和 SSD 缓存，菜单栏管理。
 - **[antirez/ds4](https://github.com/antirez/ds4)** · ★ 24.7k · C
@@ -272,10 +264,6 @@
   HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，也能配合 Claude Code、Codex 剪辑和复刻视频。
 - **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** · ★ 100.3k · Python
   一张图片即可实时换脸、一键生成视频 deepfake 的工具。
-- **[commaai/openpilot](https://github.com/commaai/openpilot)** · ★ 64.9k · Python
-  comma.ai 的机器人操作系统，目前可为 300 多款受支持车型升级驾驶辅助系统。
-- **[bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** · ★ 64.6k · Python
-  B 站开源的少样本语音克隆 TTS，1 分钟语音就能训练出不错的合成模型。
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** · ★ 24.1k · Python
   开源 AI 视频剪辑桌面工具，把长视频自动剪成带字幕封面的短视频。
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** · ★ 11.0k · Python
@@ -324,40 +312,12 @@
 
 编辑器组件、CLI、图表与构建工具，帮开发者提效的东西。
 
-- **[twbs/bootstrap](https://github.com/twbs/bootstrap)** · ★ 175.2k · JavaScript
-  最流行的 HTML、CSS 与 JavaScript 前端框架，面向响应式、移动优先的 Web 项目。
-- **[golang/go](https://github.com/golang/go)** · ★ 138.4k · Go
-  Go 编程语言。
-- **[electron/electron](https://github.com/electron/electron)** · ★ 124.5k · C++
-  用 JavaScript、HTML 和 CSS 构建跨平台桌面应用。
-- **[mrdoob/three.js](https://github.com/mrdoob/three.js)** · ★ 122.3k · JavaScript
-  JavaScript 3D 图形库。
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** · ★ 109.7k · JavaScript
   把想法、方案或代码库变成可交互图表或一页式答案，支持多种图表类型。
-- **[gohugoio/hugo](https://github.com/gohugoio/hugo)** · ★ 90.9k · Go
-  号称全球最快的网站构建框架。
-- **[sveltejs/svelte](https://github.com/sveltejs/svelte)** · ★ 90.2k · JavaScript
-  主打简单易用的 Web 开发框架。
-- **[vitejs/vite](https://github.com/vitejs/vite)** · ★ 84.7k · TypeScript
-  新一代前端构建工具，主打极快的开发服务器与构建速度。
-- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ★ 63.6k · TypeScript
-  Chrome DevTools 的 MCP 服务器，让编程 Agent 能调试浏览器。
 - **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · ★ 59.8k · Go
   阿里巴巴开源的代码审查工具：确定性流水线加 LLM Agent，精确到行级评论，内置多语言规则集。
-- **[php/php-src](https://github.com/php/php-src)** · ★ 41.9k · C
-  PHP 解释器官方源码。
-- **[gofiber/fiber](https://github.com/gofiber/fiber)** · ★ 40.5k · Go
-  受 Express 启发的 Go Web 框架。
-- **[evanw/esbuild](https://github.com/evanw/esbuild)** · ★ 40.3k · Go
-  极快的 Web 打包工具。
-- **[solidjs/solid](https://github.com/solidjs/solid)** · ★ 37.2k · TypeScript
-  声明式、高效且灵活的 JavaScript 用户界面库。
 - **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · ★ 33.3k · JavaScript
   把任意网站变成 CLI，并为 AI Agent 自动化已登录的 Chrome。
-- **[pydantic/pydantic](https://github.com/pydantic/pydantic)** · ★ 30.2k · Python
-  基于 Python 类型提示的数据校验库。
-- **[eslint/eslint](https://github.com/eslint/eslint)** · ★ 27.8k · JavaScript
-  查找并修复 JavaScript 代码问题的代码检查工具。
 - **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ★ 23.5k · Rust
   1.2MB 纯 Rust 的 3D 建模引擎，为 AI Agent 设计的无头 Blender 替代品。
 - **[thesysdev/openui](https://github.com/thesysdev/openui)** · ★ 23.4k · TypeScript
@@ -428,14 +388,6 @@
 
 任务管理器、远程桌面、兼容层，以及可自己部署的 CRM、客服、邮件等应用。
 
-- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · ★ 157.5k · C
-  在电脑上显示并控制安卓设备，低延迟投屏与录屏的经典工具。
-- **[immich-app/immich](https://github.com/immich-app/immich)** · ★ 121.9k · TypeScript
-  高性能自托管照片与视频管理方案，可替代云相册。
-- **[appwrite/appwrite](https://github.com/appwrite/appwrite)** · ★ 59.2k · TypeScript
-  面向 Agent 与开发者的开源云后端，包含 Auth、数据库、存储、函数、消息、托管与实时能力。
-- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** · ★ 42.5k · C++
-  跨平台 BitTorrent 下载客户端，无广告、功能完整。
 - **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · ★ 18.1k · Rust
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
@@ -522,26 +474,14 @@
   面向 Web 应用和 API 的 AI 渗透测试工具，会实际执行利用来证明漏洞。
 - **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · ★ 40.4k · Go
   AI 自主渗透测试系统，可自托管、不绑模型，发现带证据。
-- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** · ★ 40.3k · Go
-  扫描容器、Kubernetes、代码仓库与云环境中的漏洞、误配置、密钥与 SBOM。
-- **[keycloak/keycloak](https://github.com/keycloak/keycloak)** · ★ 38.6k · Java
-  面向现代应用与服务的开源身份与访问管理。
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · ★ 38.1k · Python
   Claude Code 漏洞挖掘与红队技能包，含 85 个技能和大量已披露报告模式。
-- **[apache/kafka](https://github.com/apache/kafka)** · ★ 34.5k · Java
-  分布式事件流平台。
-- **[Infisical/infisical](https://github.com/Infisical/infisical)** · ★ 34.0k · TypeScript
-  开源的密钥、证书与访问管理平台。
-- **[mongodb/mongo](https://github.com/mongodb/mongo)** · ★ 28.8k · C++
-  MongoDB 数据库。
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · ★ 15.4k · Python
   MCP 安全代理服务器，让 AI Agent 自主调用 150+ 网络安全工具做自动化渗透测试与漏洞发现。
 - **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** · ★ 12.7k · Python
   面向 Claude 技能系统的攻击性安全技能精选库，每个技能一份结构化 SKILL.md，覆盖从 SQL 注入到 shellcode、EDR 绕过与漏洞利用开发。
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.9k · Python
   面向红队的自主攻击 Agent。
-- **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** · ★ 11.3k · C++
-  面向 AI 训练与推理负载的高性能分布式文件系统。
 - **[NVIDIA/garak](https://github.com/NVIDIA/garak)** · ★ 11.2k · Python
   NVIDIA 的大模型漏洞扫描器，用于探测 LLM 的安全弱点。
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** · ★ 10.9k · Python
@@ -589,8 +529,6 @@
   港大数据科学实验室的个人交易 Agent，用自然语言驱动量化交易研究。
 - **[sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X)** · ★ 9,276 · Python
   A 股自动选股系统，多种技术形态扫描，收盘后运行并推送飞书。
-- **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** · ★ 3,787 · Java
-  面向数据与 AI 的开放多模态目录（Catalog）。
 - **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** · ★ 3,780 · Python
   量化交易背后的数学：10 个层级、50 个公式、148 个带测试的 Python 函数。
 - **[11charts/11charts-app](https://github.com/11charts/11charts-app)** · ★ 766
@@ -614,8 +552,6 @@
   知名品牌设计系统的 DESIGN.md 合集，放进项目就能让编程 Agent 生成同风格 UI。
 - **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ★ 83.2k · Python
   从零学 AI 工程的系统教程：学、做、再分享。
-- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** · ★ 78.0k · Jupyter Notebook
-  OpenAI 官方 API 使用示例与指南合集。
 - **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** · ★ 70.7k · HTML
   从 vibe coding 到 agentic engineering 的 Claude Code 最佳实践指南。
 - **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** · ★ 12.7k · CSS
