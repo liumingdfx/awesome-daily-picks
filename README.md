@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 281 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 285 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,12 +19,12 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（75 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（77 个）
 - [AI 模型、推理与训练](#ai-模型推理与训练)（32 个）
 - [AI 应用](#ai-应用)（27 个）
 - [开发工具与效率](#开发工具与效率)（36 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（38 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（24 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（39 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（25 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
 - [其他新兴实验](#其他新兴实验)（16 个）
@@ -128,8 +128,12 @@
   ⚠️ 疑似刷星：星标/复刻比约 160（正常热门项目多在 5–30），open issue 仅 2 个，星标数谨慎参考。
 - **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · ★ 1,201 · Python
   给 AI Agent 用的 3D 建模、光照与路径追踪，单文件 1.08 MB、零依赖。
+- **[yetone/alma](https://github.com/yetone/alma)** · ★ 938 · Go
+  AI Agent harness，也是 herdr 的图形客户端，支持 macOS、Windows、Linux、iPhone 与 Android。
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** · ★ 805 · JavaScript
   实验性开源桌面 Agent，OpenAI Skydive 的替代方案，支持 macOS、Windows 与 Linux，可用语音或文字操控桌面。
+- **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** · ★ 761 · TypeScript
+  多智能体桌面工作空间与 AI 插件框架，把 Claude Code、Codex、DeepSeek Harness 拉进群聊协作，支持插件开发与商业化。
 - **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
   给 Claude Code、Codex 和 Cursor 用的图标技能：匹配现有图标风格，或从零绘制成套图标。
 - **[xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)** · ★ 609 · Python
@@ -471,6 +475,8 @@
   Reloc 的后续版：利用 CVE-2026-114015 畸形叶证书绕过，改写 Apple 网络定位响应实现位置模拟，纯标准库 Go 代理、iPhone 无需装 CA。
 - **[madriztra/Madify](https://github.com/madriztra/Madify)** · ★ 516
   Rust 编写的轻量 Windows 10/11 浏览器，约 1 MB，带 12 套主题、加密 DNS、广告拦截与自关闭隐私标签页。
+- **[imetn/homelab-os](https://github.com/imetn/homelab-os)** · ★ 514 · Go
+  跑在 OpenWrt 家用网关上的自托管控制台：设备流量与管控、代理测速、存储容器一处看全，单个 Go 程序加网页、无需云账号。
 - **[Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent)** · ★ 508 · Rust
   面向 Windows 与 macOS 的快速 BitTorrent 客户端，兼容 qBittorrent 用户熟悉的操作与 Web API，Rust 引擎加原生 GPU 窗口，还可只经 VPN 做种并带 kill switch。
 - **[kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay)** · ★ 507 · Rust
@@ -530,6 +536,8 @@
 
 - **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** · ★ 622
   屏蔽已知的 Anthropic 来源网络。
+- **[ichioda/captain](https://github.com/ichioda/captain)** · ★ 524 · TypeScript
+  可扩展、模块化的开源验证码求解服务：一个 HTTP API 在真实浏览器里解 reCAPTCHA v2、GeeTest v4 与 Cloudflare 挑战，带 Web 面板。
 - **[joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files)** · ★ 508 · Objective-C
   基于 hotd0g 的 iOS 15–27 文件浏览器。
 - **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · ★ 506 · Java
