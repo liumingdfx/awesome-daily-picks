@@ -8,7 +8,7 @@
 
 本清单来自每日 GitHub 热门与新兴项目日报的核实记录：每个项目都回到仓库页面核对过描述、语言和星标。只收录星标 > 500 的项目，各个方面都收；每小时检查一次新项目并追加进来（每天日报推荐的新项目也会同步收录）。星标数为整理时数据，不实时更新。
 
-**收录 285 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
+**收录 301 个项目 · 每小时更新 · 星标数据整理于 2026-12-14**
 
 🥇 **买金前，先看一眼**：[观金时](https://fcwhr.wwxx.uk) 是本清单维护者做的微信小程序，实时金价、价格走势、门店饰品价、银行金条价和攒金记录一处看全，免费使用，在微信里搜「观金时」即可。它不影响本清单的收录和排名。
 
@@ -19,15 +19,15 @@
 
 ## 目录
 
-- [AI Agent 与智能体](#ai-agent-与智能体)（77 个）
-- [AI 模型、推理与训练](#ai-模型推理与训练)（32 个）
-- [AI 应用](#ai-应用)（27 个）
-- [开发工具与效率](#开发工具与效率)（36 个）
-- [系统工具与自托管应用](#系统工具与自托管应用)（39 个）
-- [基础设施、安全与运维](#基础设施安全与运维)（25 个）
+- [AI Agent 与智能体](#ai-agent-与智能体)（82 个）
+- [AI 模型、推理与训练](#ai-模型推理与训练)（33 个）
+- [AI 应用](#ai-应用)（28 个）
+- [开发工具与效率](#开发工具与效率)（38 个）
+- [系统工具与自托管应用](#系统工具与自托管应用)（44 个）
+- [基础设施、安全与运维](#基础设施安全与运维)（26 个）
 - [金融、量化与数据](#金融量化与数据)（12 个）
 - [学习资源与精选清单](#学习资源与精选清单)（21 个）
-- [其他新兴实验](#其他新兴实验)（16 个）
+- [其他新兴实验](#其他新兴实验)（17 个）
 - [参与贡献](#参与贡献)
 - [许可](#许可)
 
@@ -53,6 +53,8 @@
   用自己的订阅（Claude Code、Codex 等）跑一支 Agent 舰队，支持桌面、手机和远程运行。
 - **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · ★ 166.7k · Python
   给 AI 编程助手用的 UI/UX 设计智能技能，覆盖多平台专业界面设计。
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · ★ 130.9k · Rust
+  给编程 Agent 用的设计词汇工具：用 polish、bolder 等指令打磨界面，交付前审查 AI 味。
 - **[earendil-works/pi](https://github.com/earendil-works/pi)** · ★ 128.3k · TypeScript
   AI Agent 工具包：统一 LLM API、Agent 循环、TUI 与编程 Agent CLI。
 - **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** · ★ 120.1k · Python
@@ -107,12 +109,16 @@
   微软的 Agent 框架实验：只保留一个 bash 工具和约 200 词的提示词。
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** · ★ 10.3k · Python
   可完全离线运行的 Python Agent 框架，面向注重隐私的团队和个人电脑。
+- **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** · ★ 9,667 · TypeScript
+  DSH 官方首推的 TUI 插件，高性能低占用，带可爱像素鲸鱼与流畅鼠标交互，npm 一键安装。
 - **[google-gemini/demolab](https://github.com/google-gemini/demolab)** · ★ 8,901 · JavaScript
   Google Gemini 官方的演示实验室：构建与复现 Gemini 模型演示所用的技能、提示词和脚本。
 - **[openai/plugins](https://github.com/openai/plugins)** · ★ 8,878 · JavaScript
   OpenAI 官方的插件仓库。
 - **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · ★ 7,520 · JavaScript
   前 Cursor 工程师的 Agent 技能，把提示词转成经过形式化验证、可上生产的的代码。
+- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** · ★ 7,416 · Python
+  Agent 技能包：把一句话需求变成 2D 游戏美术素材、动作、地图，甚至浏览器里能玩的完整游戏。
 - **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** · ★ 6,360 · Python
   NVIDIA 开源计算机使用 Agent 与 CLI：在隔离的目标机器上操作桌面、浏览器与终端工作流。
 - **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** · ★ 5,602 · Python
@@ -121,6 +127,8 @@
   让 AI Agent 生成可直接使用的图片、视频、音频与 3D：自动选模型、先估价再消费，经 Scenario MCP 保持角色与品牌一致。
 - **[xikhar/papercraft](https://github.com/xikhar/papercraft)** · ★ 4,936 · JavaScript
   Agent 技能：用手工立体纸艺（pop-up papercraft）风格制作游戏、互动场景、网页和动画。
+- **[Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)** · ★ 4,890 · Python
+  开源语音加屏幕 Agent：说一句话，Mac 就照着做。
 - **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · ★ 3,534 · TypeScript
   MiniMax 开源的编程 Agent 框架与本地运行时，含终端界面、CLI 和 SDK。
 - **[AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra)** · ★ 3,207 · Python
@@ -136,6 +144,8 @@
   多智能体桌面工作空间与 AI 插件框架，把 Claude Code、Codex、DeepSeek Harness 拉进群聊协作，支持插件开发与商业化。
 - **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** · ★ 754 · Python
   给 Claude Code、Codex 和 Cursor 用的图标技能：匹配现有图标风格，或从零绘制成套图标。
+- **[pingdotgg/t3os](https://github.com/pingdotgg/t3os)** · ★ 688 · Python
+  给 Agent 用的操作系统，早期 alpha，作者自称相当粗糙、使用需谨慎。
 - **[xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)** · ★ 609 · Python
   供 Claude Code、Codex 等 Agent 操作的科研论文图表绘制工具，自动生成论文图与表格。
 - **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)** · ★ 589 · Python
@@ -244,6 +254,8 @@
   在自己电脑上用文字生成整首歌的音乐模型，流式生成速度比播放还快。
 - **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** · ★ 1,554 · Jupyter Notebook
   通用大脑基础模型，一个模型处理 EEG、MEG、iEEG、fMRI 和 fNIRS 等脑信号。
+- **[Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)** · ★ 916 · Python
+  高效 KV-Cache 与快权重预填充方案，面向编程与语言任务。
 - **[weightspacelabs/theta](https://github.com/weightspacelabs/theta)** · ★ 741 · Python
   面向神经网络本身的基础模型。
 - **[facebookresearch/DeFormer](https://github.com/facebookresearch/DeFormer)** · ★ 601 · Python
@@ -310,6 +322,8 @@
   Nano Banana 3 的 Python、Node.js 与 cURL 客户端，支持透明 PNG、图层、SVG 和 8K。
 - **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** · ★ 776 · JavaScript
   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型。
+- **[ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse)** · ★ 714
+  爪语 PawMuse：3D/2D 活体键鼠同步 AI 桌面伴宠，支持 macOS、Windows 与 Web。
 - **[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)** · ★ 697 · Python
   估算论文在 ICLR、NeurIPS、ICML 等顶级 AI 会议的录用概率并给出定位建议。
 
@@ -395,10 +409,14 @@
   实验性 JavaScript 引擎：100% safe Rust 编写、零外部依赖，支持带版本的状态快照。
 - **[xsser/agx](https://github.com/xsser/agx)** · ★ 521 · Python
   把 Gemini Web Agent 桥接进 Antigravity 子代理（经 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI），主打翻倍 Antigravity 与 Gemini 配额。
+- **[Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper)** · ★ 521 · Python
+  本地 Python 网页抓取工具，供终端或 AI 助手使用，可从网站、API 与文档提取 JSON/CSV 并断点续采。
 - **[taehnkim/webxtract](https://github.com/taehnkim/webxtract)** · ★ 519 · JavaScript
   从原始 HTML 提取文章元数据、正文与 Markdown 的零运行时依赖 JS 库，Node 与浏览器包均小于 100 KB（gzip）。
 - **[anomalyco/baku](https://github.com/anomalyco/baku)** · ★ 507 · Rust
   面向 Agent 的无头 Blender：常驻守护进程加 CLI 与 MCP，用 JavaScript 调用 bpy API，无需 Python。
+- **[ktiays/UiUi](https://github.com/ktiays/UiUi)** · ★ 507 · C++
+  UIKit 风格跨平台 C++20 UI 框架，带视图、控件、导航、手势、弹簧动画与玻璃材质，支持 iOS/macOS/Android/Web。
 - **[Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor)** · ★ 503 · Python
   Google Antigravity（AGY）一键部署套件：精简防截断规约、三阶段巩固 Hook、自动更新冻结与一键无损回滚。
 - **[challmy/Sharkode](https://github.com/challmy/Sharkode)** · ★ 502 · Swift
@@ -412,6 +430,8 @@
   现代化的 Windows 任务管理器，Rust 加 GPUI 构建。
 - **[larpcity/larp](https://github.com/larpcity/larp)** · ★ 16.8k · HLSL
   兼容层：在 Windows 上原生运行 Xbox Series 游戏（需自备游戏文件）。
+- **[HuhDept/WinRust](https://github.com/HuhDept/WinRust)** · ★ 14.9k · Rust
+  Rust 写的 Windows Shell 替代：任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理，一个安装包搞定。
 - **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** · ★ 14.7k · Swift
   自制「AirTag」框架，借苹果 Find My 网络追踪个人蓝牙设备。
 - **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** · ★ 13,875 · Rust
@@ -440,8 +460,12 @@
   从零打造的原生邮件客户端，主打速度和低内存占用。
 - **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** · ★ 4,212 · Go
   开源自托管客服工单系统，单文件部署，Intercom/Zendesk 的轻量替代。
+- **[Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)** · ★ 3,767 · C
+  把 Amazon Echo 改成本地 Home Assistant 语音卫星：保留唤醒词与拾音，用小体积 C 守护进程替代 Alexa，无云端。
 - **[anshpay/simbox](https://github.com/anshpay/simbox)** · ★ 3,132 · Python
   在 Linux 上近原生速度运行苹果生态模拟器（iOS/iPadOS/watchOS/tvOS），无需 Mac。
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** · ★ 2,830 · Rust
+  Rust 写的 Windows 11 任务栏、主页面板、开始菜单与窗口切换器。
 - **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** · ★ 2,199 · Swift
   在 x86-64 Windows 上以窗口应用运行完整 iOS：QEMU 虚拟 iPhone，Vulkan GPU 渲染。
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** · ★ 2,128 · Rust
@@ -463,6 +487,8 @@
   在树莓派 5 / CM5 / Pi 500+ 上直接运行 macOS，带硬件加速 Metal 图形与原生硬件集成。
 - **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** · ★ 636 · Python
   独立脚本：把 3uTools 的 FairPlay 凭据安装到设备上，让已下架应用可以永久签名。
+- **[zidhuship/silvex](https://github.com/zidhuship/silvex)** · ★ 584 · Swift
+  Apple Silicon 游戏启动器，带 1080p 预设、60 Hz 帧生成与稳定声音。
 - **[yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)** · ★ 534 · Swift
   专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台，采用 Liquid Glass 设计。
 
@@ -489,6 +515,8 @@
   用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM，基于 WebRTC 自托管。
 - **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** · ★ 501 · C++
   在 OPPO Pad Mini 上原生运行 macOS，带 iPadOS 级触控体验、启动镜像与双系统引导指南。
+- **[ehmo/imsg](https://github.com/ehmo/imsg)** · ★ 501 · Rust
+  纯 Rust 的 iMessage 协议客户端与 CLI，附分步协议手册。
 
 ## 基础设施、安全与运维
 
@@ -526,6 +554,8 @@
   模型指纹检测工具，带共享的 Web 与 Bun CLI 参考库，用于辨识模型身份。
 - **[sai2fast/zword](https://github.com/sai2fast/zword)** · ★ 2,807 · Rust
   为 AI Agent 打造的逆向工程引擎，几秒反编译整个二进制。
+- **[armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)** · ★ 2,490 · Go
+  非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 与 Linux，用 Mozilla 账号登录。
 - **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** · ★ 2,408 · TypeScript
   开源渗透测试 harness。
 - **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** · ★ 1,351 · Objective-C
@@ -648,6 +678,8 @@
   趁你睡觉花掉剩余 AI token，把笔记里的想法做成项目。
 - **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** · ★ 846 · Assembly
   PS5 14.00 内核读写（14.00–14.23）越狱研究，作者称内核读写已完成、可自行克隆构建。
+- **[cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises)** · ★ 691 · Python
+  680 个健身动作的 3D 演示（男女两种身体模型），带 Web、iPhone 与 Android 播放器。
 - **[seek0999v2/Polaris](https://github.com/seek0999v2/Polaris)** · ★ 645 · JavaScript
   Windows 上的免费 Fortnite 伴侣应用：今日商店、宝箱与 NPC 地图等数据直接读自游戏文件。
   ⚠️ 疑似刷星：星标/复刻比约 161（正常热门项目多在 5–30），open issue 为 0，星标数谨慎参考。
